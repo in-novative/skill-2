@@ -1,0 +1,46 @@
+{"local": ["read_a", "read_b"], "viable": ["read_a", "read_b"]}
+{"local": ["read_a", "read_b"], "viable": ["read_a", "read_b"]}
+{"local": ["read_a", "read_b"], "viable": ["read_a", "read_b"]}
+{"local": ["read_a", "read_b"], "viable": ["read_a", "read_b"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["verify_access", "read_a"], "viable": ["read_a"]}
+{"local": ["verify_access", "read_a"], "viable": ["read_a"]}
+{"local": ["verify_access", "read_a"], "viable": ["verify_access", "read_a"]}
+{"local": ["verify_access", "read_a"], "viable": ["verify_access", "read_a"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["verify_access", "read_b"], "viable": ["read_b"]}
+{"local": ["verify_access", "read_b"], "viable": ["read_b"]}
+{"local": ["verify_access", "read_b"], "viable": ["verify_access", "read_b"]}
+{"local": ["verify_access", "read_b"], "viable": ["verify_access", "read_b"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["verify_access"], "viable": ["verify_access"]}
+{"local": ["verify_access"], "viable": ["verify_access"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["issue"], "viable": ["issue"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}
+{"local": ["decline"], "viable": ["decline"]}

@@ -1,0 +1,36 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model weights, adapters, and local caches
+models/
+checkpoints/
+outputs/
+runs/
+.cache/
+hf_cache/
+*.safetensors
+*.ckpt
+*.gguf
+*.pt
+*.pth
+*.bin
+
+# Downloaded benchmark trajectories and local device reports
+pilot/source/output/
+pilot/x203_inventory.json
+pilot/x203_ops.json
+
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local logs and editor files
+*.log
+.vscode/
+.idea/

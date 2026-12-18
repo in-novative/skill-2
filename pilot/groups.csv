@@ -1,0 +1,873 @@
+﻿model,matched_by,group,domain,goal,nrows,all_pass,pos_index,neg_index
+qwen3.5-4b,rule,0009e1101da4806f9814762a3827b3b24b17013d2cf3c0b37e4a0c059c930864,online_market,use_coupon,3,0,133,134 135
+qwen3.5-4b,rule,01dfc2cdc35a66436bc13ada2cda5c1625f7d429578191626eac16b4787bd90f,library,pay_late_fee,2,1,40,41
+qwen3.5-4b,rule,035e9d3e10929c9267143acf7872aab9fe0db08765751074558fcc158412b925,online_market,add_shipping_address,2,1,51,52
+qwen3.5-4b,rule,03b451699caaacef8bf42362b10139f930c13a6fda7450a6665165d4b2aa0d56,bank,set_safety_box,3,0,89,90 91
+qwen3.5-4b,rule,047faa3a961767dfe9604e8056182727ce7dc40209e1990caa5e379d99f5936b,library,borrow_book,5,0,4,5 6 7 8
+qwen3.5-4b,rule,06c1c0dd0433c0837479d16efd938bf165459d9a352a15c044700945c124966e,hotel,process_guest_checkout,2,0,174,175
+qwen3.5-4b,rule,0748284534d49025bb8daaaead3bcd83a769ea536d343d3db77da0f6984c2fe0,dmv,change_dl_address,2,1,8,9
+qwen3.5-4b,rule,0be110fedc87a5a1818bfc05ead8237d1f5af2beb731638893ce7e3f751a8d31,hotel,process_guest_checkin,2,0,163,164
+qwen3.5-4b,rule,0e25cf2c4e130a6a2baf624f6741291d42fe83d2df54fdff352ffc76c18e90b9,hotel,request_room_change,2,1,187,188
+qwen3.5-4b,rule,0ebcbc47f0fdf6bc786e6650b3a42e1d060dd71621434e53edfbd9a6ea37d57c,hotel,book_room,3,1,0,1 2
+qwen3.5-4b,rule,0fbf8777139c641054a430127ac6434c44773c218d859facd5ef33d8800d3a41,online_market,add_review,3,0,21,22 23
+qwen3.5-4b,rule,109f30ac37047c34673fe6e4896a4bb20232cc9d61a76db994ccf4158cf1ef7a,hotel,modify_reservation,8,0,68 69 70,71 72 73 74 75
+qwen3.5-4b,rule,1166434e594383942189301f82f18c6f27f26ff20ce6f6dc5f06ee759f07baf6,online_market,add_review,3,1,15,16 17
+qwen3.5-4b,rule,12766d26e1a4712364de4ca1db67dd168bb6ddda189122782028d5ae1f228994,bank,transfer_funds,4,1,111,112 113 114
+qwen3.5-4b,rule,140297ec226e1f753f4660afa153bb2070580ce16eae82c9dea1dded20316e88,healthcare,appeal_claim,3,0,10,11 12
+qwen3.5-4b,rule,14b47e7028290d7b89c5a0b169a5795a8bb245662b48494022cfb282ddc4acf5,bank,get_loan,3,1,41,42 43
+qwen3.5-4b,rule,16052e20f2c3ee349b223287bebe1ead7b25349f54a90241b1a629f1a5c09e29,healthcare,appeal_claim,2,1,6,7
+qwen3.5-4b,rule,169a2ffb9e30c15749d16a1ed79ff73603ae1e69eb5a0b0c40380a69d2ce89c1,hotel,book_room,8,0,23 24 25,26 27 28 29 30
+qwen3.5-4b,rule,188b3fafd844fc2f660e9f37bd521ea946724cd67f3e8dac5f454f70b127463a,hotel,modify_reservation,2,0,55,56
+qwen3.5-4b,rule,19584c23fd386a9ac95bfa71e9448cccf178cede3ced009a248b68938104a5b0,online_market,use_coupon,2,1,127,128
+qwen3.5-4b,rule,19bff49f34a19b4492b89280c4e3ca18ecb51f89a08b1d9949f626de500d4c25,university,change_major,6,0,7,8 9 10 11 12
+qwen3.5-4b,rule,1a2ad2bcc9a067dbb466247b70dc44b77ea485eebbef098e78754312e23d0a77,bank,cancel_credit_card,3,0,9,10 11
+qwen3.5-4b,rule,1b704556943e3ff9542913b05f525092240070f1c5b7e55597af8294b11ce7e1,online_market,exchange_product,11,0,94 95 96,97 98 99 100 101 102 103 104
+qwen3.5-4b,rule,1c3d0b5292b790d89222f083042b2416e1ab792a429780ad011952574641a020,online_market,use_coupon,3,0,136,137 138
+qwen3.5-4b,rule,1c5621ad8b109d009f2c620cc1ef1b8e6cb25245437d8ed0c635ce6e6206021d,healthcare,submit_claim,7,0,72 73,74 75 76 77 78
+qwen3.5-4b,rule,1d3d7e94ac08bc8c7dde5f907a4c1f77b908eb8e9231564d9a17ecd617615a32,hotel,modify_reservation,8,0,87 88 89,90 91 92 93 94
+qwen3.5-4b,rule,1e843069d6466b47b193a865212973de41be334b6af1b073f694f9dfe558156e,hotel,modify_reservation,4,0,47,48 49 50
+qwen3.5-4b,rule,1f831ac8efb1ba63dc13dde747631fd6988fe20ea54e516b60361a06e1c17584,dmv,schedule_test,4,1,53,54 55 56
+qwen3.5-4b,rule,1ff89c8d2661dffdd59b15d947ce099fb98d1b67f94f860748f3c1b4bb10776d,hotel,modify_reservation,3,1,76,77 78
+qwen3.5-4b,rule,206ab21a107dded3accd1df3fde51e40b68a25c5f7e3948165ee776ba72661ff,university,drop_course,4,0,20,21 22 23
+qwen3.5-4b,rule,2119efde9ce783b80ba5df96f9f387811b5151c232f0d4f3e35f102de842c835,healthcare,submit_claim,2,1,57,58
+qwen3.5-4b,rule,22c9cb685eb7b2003bbe9150cb8aca96086282339220f713c6a8618020aec540,hotel,book_room,2,1,3,4
+qwen3.5-4b,rule,26015ea1f0606c67a8dc89a0d227128ef5289bf83c35eddb51ce9bd9ae3425f5,online_market,add_review,4,0,34,35 36 37
+qwen3.5-4b,rule,2662f399e3f8f57b6173d4d9e90940269d47dc3de00968eef638a6a75d594ae0,online_market,return_order,2,0,115,116
+qwen3.5-4b,rule,26e28b419fca66b47060701d850f01d93e067428f5f90f468702a48c5a4bd276,hotel,modify_reservation,11,0,99 100 101,102 103 104 105 106 107 108 109
+qwen3.5-4b,rule,29b8bf98790271f75372f50f74fbd2cef16dd3aeb450adb1c4bd18a3d5f6c9cf,library,update_membership,2,0,64,65
+qwen3.5-4b,rule,2a32606ec5a4996877720769aa521cd9ace8ed3a90eacc40807f6a11bb4edd4b,bank,set_safety_box,4,0,81,82 83 84
+qwen3.5-4b,rule,2b90f73bb3bd3acc58e8e12d5c3228ed1d76885807ea491a5820db90b9d87050,dmv,renew_vehicle,3,0,43,44 45
+qwen3.5-4b,rule,2c30fba0e51f884da49b716ac3c01f0ab52dee427d19c7e57020775c50f2229d,library,reserve_room,3,0,47 48,49
+qwen3.5-4b,rule,2f8abb18a59ec5c69720d6a9ec3d495ba00835278be751b3daa5d536fee83259,dmv,change_vehicle_address,3,1,22,23 24
+qwen3.5-4b,rule,2fc2c1c761d0094dead0a3a7024d9ad96ad778201094f76a6c9b544ae14dcede,online_market,use_coupon,4,0,159,160 161 162
+qwen3.5-4b,rule,2fdc25d00429cc71857c47f5363a8ccdc18ce9ac93a2fdd2871e1f2219857d59,bank,pay_bill,3,1,58,59 60
+qwen3.5-4b,rule,30f238d5d0937ccbdf5e77c3f38f22824c69db5070038a233e8afb2d0128a5b4,healthcare,submit_claim,3,0,59,60 61
+qwen3.5-4b,rule,313ce14485d5aa5a3666026ab90fec758c48f5c8cfad1b8907b933cc880c0d49,dmv,renew_vehicle,3,0,46,47 48
+qwen3.5-4b,rule,34d91eb5bbad16372ce81bbb122207310e1db15a1d4ce41cf463662c93206253,library,borrow_book,7,0,29 30,31 32 33 34 35
+qwen3.5-4b,rule,361ab72a81b983bd1d819f92f65dfee40ae564641145b008a01c8ff845985e17,hotel,request_room_change,2,1,189,190
+qwen3.5-4b,rule,38818cc848cc498fdd78ec7db0202f37bf9901cb288dd3bf28bb9e032cb1a911,bank,apply_credit_card,2,0,2,3
+qwen3.5-4b,rule,39396b02f68e8e6ec7b97b7d94ce1d1e47d065c2c3bbd813849f54f050169dcd,bank,deposit_funds,3,1,30,31 32
+qwen3.5-4b,rule,3a8d071fad903d3dd3897e169307904b123f3ace41a9e902028ab86eaa2ab5aa,library,add_book,4,0,0,1 2 3
+qwen3.5-4b,rule,3b31be3db71e2762ea28b799c92c6b19ebcbac1efc873736fc4ff93c0b699096,dmv,change_dl_address,2,1,10,11
+qwen3.5-4b,rule,3db926679b6aeec4390c3d0400560e6240df5fbd3acb6c5b79913d7d2f1f6f64,bank,apply_credit_card,2,0,0,1
+qwen3.5-4b,rule,3ee367e826d9e501ad72c0296a51906ccf035b37ef27c8098af1bf46cfd0461f,library,check_return_date,4,0,36,37 38 39
+qwen3.5-4b,rule,3fc092ef77e376a6e41f61ed1c2fdb291a3e4117eb8bfd331c3d19eada3f7f74,dmv,renew_vehicle,2,0,38,39
+qwen3.5-4b,rule,4039df8eeb5a0760ee2c236d82a1b99dcf20ee57d3648a4ad144b6fc5c4f6dea,online_market,add_review,4,0,0,1 2 3
+qwen3.5-4b,rule,40a4099a47ff1b0409ee7da9846fb5193731b19abf5bf76f8624fb5d1d2b45d1,dmv,schedule_test,2,1,63,64
+qwen3.5-4b,rule,43963b47f2c79035030b995cb855cb9ff2e325d8a668ac71c0c4bfd67e26ce5f,online_market,exchange_product,6,0,60,61 62 63 64 65
+qwen3.5-4b,rule,458e7eda350584f21009ea4f0d77dc966754bbd00faf67f4b9388518eadcdc4a,hotel,modify_reservation,2,1,51,52
+qwen3.5-4b,rule,488d28248b1dc38a903cf1f9045585d18f3b7dda709456cc5d41a4ffb3ad88e2,dmv,change_dl_address,3,1,12,13 14
+qwen3.5-4b,rule,4982d34600dd925ae1c7974a3072f63bb52ed9683f09f151e6876ffa82ce5965,online_market,place_order,2,1,113,114
+qwen3.5-4b,rule,4a91fd65c59709189ece77a136cc46acaa6fd5e86dab96a59231f330b7faa464,university,request_graduation,8,0,34,35 36 37 38 39 40 41
+qwen3.5-4b,rule,4b9f84bbdafb48e307f7d98ee936ad2e70f9ee7fb3805f517f9a7af259b59be3,library,borrow_book,3,0,21,22 23
+qwen3.5-4b,rule,4bd70fc98a4f25df037a967015af3c3cd05085badba0d2362121585ae0009a52,online_market,add_review,4,0,30,31 32 33
+qwen3.5-4b,rule,4c835a17bfb4f3a2d07efec1f41d6b268b988e8a75f1528fb19bf7fda4299f9d,healthcare,reactivate_policy,2,1,26,27
+qwen3.5-4b,rule,4d1fe25c815a32a23b42afba3b7c770a448a0da5698f476779ed41783ac98391,bank,close_account,2,0,26,27
+qwen3.5-4b,rule,4e15e30ddc83dc32fb9b6940d1222ea24bded65fdea33b3328c84ca04b36ef62,dmv,validate_vehicle_insurance,3,1,94,95 96
+qwen3.5-4b,rule,4f8ee646dd5154797de96f7ecfae6d8f3db22f528e1aa2f883845e8385009e47,healthcare,schedule_appointment,3,1,35,36 37
+qwen3.5-4b,rule,4f9bbcfe4c1e5f993f25eac4cb541c9f7b5d5d2f4e4b72b6eabc796cd077f561,online_market,cancel_order,2,0,58,59
+qwen3.5-4b,rule,4ff127da85a7b07f1b9e270b8c0785a127a44a63d9bc09906947fc2a03d312d2,online_market,use_coupon,2,1,131,132
+qwen3.5-4b,rule,50f9842f260c56b7d6a8d9a83442fe4d83245514c7064c59c2447cc6ca17cb21,online_market,exchange_product,8,0,78 79 80,81 82 83 84 85
+qwen3.5-4b,rule,511a1c83dc494a5119d2c07b984e386965c5503e7b9c6b8d884eca18900cd0e2,dmv,cancel_test,3,1,0,1 2
+qwen3.5-4b,rule,517cf3b7b03ffa6449435dd6ef717f6775307ea206f36ee00e251800dd143969,online_market,exchange_product,8,0,86 87 88,89 90 91 92 93
+qwen3.5-4b,rule,51c679eae7b2fe1bcc7346c1edccacecac569d4e0d03d295137a537a09ad7660,hotel,modify_reservation,11,0,121 122 123,124 125 126 127 128 129 130 131
+qwen3.5-4b,rule,5392fdd6ac5b73fc842a24155ab3b1081d304f4ce4083153c29b3eb54fbbf2a1,dmv,schedule_test,6,0,65 66,67 68 69 70
+qwen3.5-4b,rule,55b59c6883c9c3c41bf5e639e85a8026ee9704ec87818f6e9d732259b0340d10,bank,get_loan,2,0,39,40
+qwen3.5-4b,rule,56b5a2c1259992192b631e9212236ce5fe100d3230b69fa1baf627626d0b80d5,healthcare,update_policy,3,1,88,89 90
+qwen3.5-4b,rule,577cf9824dbe6dd606dd6a380641aea8e9c37310c8f8c0cebf91149418f02d2b,online_market,use_coupon,2,1,129,130
+qwen3.5-4b,rule,57bfccdd7f2db6cdfd61a9503feef40ecf16cef2e62dcf5b98984fb24021696f,online_market,use_coupon,4,0,155,156 157 158
+qwen3.5-4b,rule,59a16b46b55c23fa9eea1899b65cb3e4a714f104c95a34da57a4cb41f05b7a79,bank,exchange_foreign_currency,2,0,35,36
+qwen3.5-4b,rule,5c009335dab2949ae53b15b710a43cb12f1eef0b586ec1d85b0b81d937f81be0,online_market,exchange_product,2,1,68,69
+qwen3.5-4b,rule,5cc896500d3ce0c22919acc0d51aa6cf9fa9221d9c542d772374417f0fee0c60,library,reserve_room,3,0,44,45 46
+qwen3.5-4b,rule,5f9fb01976bd23181a29cc5b6039ea778af877a028285177eb756898aacdad99,hotel,process_guest_checkin,3,0,167,168 169
+qwen3.5-4b,rule,5fe20b23fcbb3a559e7189cb324630cf78241193d6acf34d268ea18d8e126315,healthcare,appeal_claim,2,1,8,9
+qwen3.5-4b,rule,60d01ea184f55288120bb76375717d2eed3f54a2e17828fc06eb3b64121b5695,online_market,exchange_product,2,1,66,67
+qwen3.5-4b,rule,6131ef815731eacbaebb73babdb41afe96b62881eecc50e701d1105db788b2bf,bank,pay_bill_with_credit_card,3,0,63,64 65
+qwen3.5-4b,rule,61ce875a80ec053e48bf74170ad0a2b3c93853f25c20425085ded1173a84e79a,online_market,use_coupon,3,1,145,146 147
+qwen3.5-4b,rule,6422c646780a09bbcef7769eb5f3e196322c85c35eb16be452eb84f9c02b9a3d,dmv,renew_vehicle,2,0,36,37
+qwen3.5-4b,rule,65d287f4aa9f855dab987a8f2bf1c8387421782639a4330b924e4b7b2795fe52,dmv,change_vehicle_address,2,1,20,21
+qwen3.5-4b,rule,65ed5e73f09ab327a0726cc31caf3419d3a24640694d37fa6d2163eda1064704,online_market,add_review,4,1,38,39 40 41
+qwen3.5-4b,rule,66121c2e085b498bb31f69fb504471f8503acce8568d527dda9226a2a9d28b13,bank,cancel_credit_card,2,0,14,15
+qwen3.5-4b,rule,676b7d4d787ebafdd0f5949b734e20bacb64a5c852bea33f0d7181823fd10a65,library,show_available_rooms,3,0,61,62 63
+qwen3.5-4b,rule,68ffb15359e66bf2d446d888303ce7360a33dd1f980e2cfeaddd4e261e4ca28a,bank,transfer_funds,2,1,115,116
+qwen3.5-4b,rule,691652edc9f530a9162b9d76f086c8c4b6ef306661e880a231211738f72e901e,bank,transfer_funds,3,1,131,132 133
+qwen3.5-4b,rule,6a40f9d3d9585de972de9286b86964301ed2fab44a3471ad4a787f165dfe0419,online_market,cancel_order,3,1,55,56 57
+qwen3.5-4b,rule,6cec9178239a885ee95639648a32746eb1b9ed00280f07a20cc61ea993cd9250,bank,set_safety_box,4,1,85,86 87 88
+qwen3.5-4b,rule,6d99964be85cb0c45ce8dbf93d5f5a7cae07dcbb84f994fe0df94132b665f76c,bank,transfer_funds,3,1,124,125 126
+qwen3.5-4b,rule,6edc4360c7b6439a199e9027db307e6028c89b0f8108049b2d9c1125e9a67630,dmv,cancel_test,2,0,3,4
+qwen3.5-4b,rule,6ef77a3a26aa46ba87c0b3ddbbc8b13049636c17ec584324e56beb9f5ad234c3,healthcare,update_policy,2,1,83,84
+qwen3.5-4b,rule,6f39af1537396dd3d3c09a2d8499d6ed2877b85c7ec617f044bd5ce844d4f0b8,bank,set_safety_box,3,1,95,96 97
+qwen3.5-4b,rule,711fa3fa1a5491c8fb10baf0fe7472d4b547414d2ab8abf1e47618bcb5e68405,online_market,add_review,3,0,12,13 14
+qwen3.5-4b,rule,724f3eea758e80b5bcfc2e0be69578aaba2f2e02f8394a02deb9c871ee9ebf6c,bank,get_loan,4,0,47,48 49 50
+qwen3.5-4b,rule,7281268e39761d4750c946918ac54e9ba7ce59d4b416271be3179a05a99b4bbc,healthcare,update_policy,3,1,100,101 102
+qwen3.5-4b,rule,751f7ddde472d1019b1c91ec19b708b19b81dc0e3a292bd7fab81b546cc88a16,healthcare,update_policy,5,1,119,120 121 122 123
+qwen3.5-4b,rule,7540f267486b1b2422b5386c829e052dfcbc807aaba365a41b07a646fb2e58c1,online_market,use_coupon,3,1,148,149 150
+qwen3.5-4b,rule,758f9a2de9711015daed3a34afb4d271fbf0c356688d7cdd06456497ba88f378,dmv,update_test_status,2,0,84,85
+qwen3.5-4b,rule,764288bae4f089c749924a76b2bb8c455df6757449754977b68e3afd24ca76c2,dmv,validate_vehicle_insurance,2,1,92,93
+qwen3.5-4b,rule,7763d8716d468382b310c85df60ba8cb4d61d0bd298e2e3eb0136242e5c8af3f,online_market,add_review,4,0,42,43 44 45
+qwen3.5-4b,rule,77f18687125bc7fcd8296a11df353c8bfe5d1ff93b81624888ddcba46e1b7bad,online_market,add_review,2,1,4,5
+qwen3.5-4b,rule,7b05c5326e2c1cc421f1ceea247968a778517ea62c9310bed4804b4a63f3c23f,hotel,modify_reservation,11,0,110 111 112,113 114 115 116 117 118 119 120
+qwen3.5-4b,rule,7b6be2f614c14616c0567ccd63586583bd68a975495975eba201873bb34b33e5,dmv,transfer_title,3,1,79,80 81
+qwen3.5-4b,rule,7bc5882429e2bc47df004a9869ed4b287490b57c78dd33631c37a5e651034319,bank,set_safety_box,2,0,76,77
+qwen3.5-4b,rule,7dece8feebd0c439659957592661e8200ff78d882a00a20f6fe8d701cf5f671f,online_market,add_review,3,1,18,19 20
+qwen3.5-4b,rule,7e66f3f04e51f3ada697e0d058be52e85f04f9bbef151f3c5893a8f6bf8f25e4,healthcare,add_authorized_provider,4,1,0,1 2 3
+qwen3.5-4b,rule,808cec7191785857d003ad2ce6ef995cb581621a5d754a49b725590be749135f,healthcare,update_policy,3,1,91,92 93
+qwen3.5-4b,rule,83188d21856c0e5f796d78a5abcd034a33c953b424f8abd39bcd374970794587,hotel,process_guest_checkout,2,0,170,171
+qwen3.5-4b,rule,832f070246bb626b82beb42f6ca3c572a9f03aeb2d3652523a4c960c87f289e0,bank,set_safety_box,3,1,92,93 94
+qwen3.5-4b,rule,845eb68728aa0d9c26ce01c0c5fd32226659c26f5d7ac4e747ddb5cc0f20c6a6,online_market,exchange_product,3,0,75,76 77
+qwen3.5-4b,rule,84ce5189b879261984f933ce1114ca3a38c0498fd61cc7d71c39fa3fa2221e03,bank,get_account_owed_balance,2,0,37,38
+qwen3.5-4b,rule,858dcf74861e98c5defbec11661b68577169169dfaf163fc4a0d6f467bde4661,healthcare,update_policy,4,1,115,116 117 118
+qwen3.5-4b,rule,86a41e7b50ba9f871d91a2952244e98d240218bda81c70dc241291297295828f,healthcare,update_policy,3,1,97,98 99
+qwen3.5-4b,rule,877d4bb42b8087cb9a5028299aafc656f40e407f7c5baa482a5f52dc8c31136a,healthcare,get_policy_details,3,0,18,19 20
+qwen3.5-4b,rule,890db534b47f384af7d2f8de69a0dedde71cae5a3f1a74c66936ccfa20f1930d,dmv,renew_vehicle,4,0,49,50 51 52
+qwen3.5-4b,rule,8cf8269b6538769de343d4e249245176e53677f511b37581289dd476f838f8f9,healthcare,add_authorized_provider,2,1,4,5
+qwen3.5-4b,rule,8d3835f23ad043520cb3767ba2aef2c4b138760450a0643655290bd2c544f9d4,university,apply_financial_aid,7,0,0,1 2 3 4 5 6
+qwen3.5-4b,rule,8d6cab3104e57ce238d2f6d3b88b27edeb7e559f530b18029e3795929533f13c,healthcare,schedule_appointment,2,1,30,31
+qwen3.5-4b,rule,8ddaed506e4ac89b637bb99de4eea2a55f29cf47b303934d5cf7c4b5055fb7b4,hotel,cancel_reservation,2,1,42,43
+qwen3.5-4b,rule,8e0293465a34fa6100d1a82bf27e14b60375aef17953531b5710e268404051bc,library,borrow_book,3,0,11 12,13
+qwen3.5-4b,rule,8ebd3c86051e3491f23caa60fcfa6bd3850da1bf439fd3b765a5c63aff504606,dmv,register_vehicle,4,1,25,26 27 28
+qwen3.5-4b,rule,8f8f9a32fb7fa8da849ff20efd7290abdd72cf805097b09e702e7423b8d8e9a4,dmv,transfer_title,2,1,75,76
+qwen3.5-4b,rule,8fb055bf79cca94e300783ee9fefefd9cda7c34a590e9a007598c9e7fc93f7c4,hotel,book_room,11,0,31 32 33,34 35 36 37 38 39 40 41
+qwen3.5-4b,rule,911717ca8648212856c4e89e2138ce04bfb380eba83d8b227dce4506636f0299,online_market,add_to_cart,2,1,53,54
+qwen3.5-4b,rule,93ae0e26434d64a2f462f1c0fa5dddcbe10e1ddd16fd8636f3401fd500b2e0a8,hotel,book_room,5,0,7 8 9,10 11
+qwen3.5-4b,rule,93de56cc383267dc92d477ca09471cd10ef0aa5ec0ec8b6d47696bf2d779bf1a,bank,cancel_credit_card,3,0,16,17 18
+qwen3.5-4b,rule,951e3d448aa7d9cc68dd55404e7058a73ae47835385cb73646aaafa1b90dcd1b,healthcare,schedule_appointment,5,0,43 44,45 46 47
+qwen3.5-4b,rule,956347715899d507353cbd7027c19004e83d39ace14e25ca2fc1739b26855fa7,library,borrow_book,2,1,9,10
+qwen3.5-4b,rule,963615cc43d254045fc0edf0acc13dd4143a6dccbff0238fc912ad454b13906f,bank,exchange_foreign_currency,2,0,33,34
+qwen3.5-4b,rule,970019b1bde5914b7ac5ee8b016a1c55b498ad27c465b07cdcba033528eab03c,bank,pay_bill,2,0,56,57
+qwen3.5-4b,rule,9a5d681b82c9a51e7f30413ce7ea3b4874cfb175abbd449c97509426883ce3af,bank,set_safety_box,5,0,102,103 104 105 106
+qwen3.5-4b,rule,9a7e52ec4a92c1aafabe55783c79733f007be070bfe4bb1e3cab36c314705c63,online_market,use_coupon,3,0,139,140 141
+qwen3.5-4b,rule,9ba109a11e2de280d3051a3ffc4806d00ddfb999dc4870c2e17a3e21da1a0cde,hotel,process_guest_checkout,2,0,172,173
+qwen3.5-4b,rule,9c7aed3ccd8e190b77d39cb943191894a4abcb02f25eb36897a399072101fa12,healthcare,update_policy,4,1,103,104 105 106
+qwen3.5-4b,rule,9c81bd4d0405bfac3743e3b8c6a3de74cb68c5a2b1c823af64c689b62dcbdf90,dmv,change_vehicle_address,3,1,15,16 17
+qwen3.5-4b,rule,9d2535d25393f3b9e0a00b2b93d82eafaef68ce96b3b5767af45e2368f4c74ba,bank,cancel_credit_card,3,0,23,24 25
+qwen3.5-4b,rule,9d6633f406006563d320f622e2416b688b42555ef4f63367735f3ca90844c90d,hotel,place_room_service_order,2,1,157,158
+qwen3.5-4b,rule,9dd610b0f8acac0be9d4fede49cf1f534daaa9c1a79025a4e785c55aa3aa2a65,healthcare,update_policy,3,1,94,95 96
+qwen3.5-4b,rule,9e9e643d9d7b19d81555bda0578994d46d15190e688ab9004ce1fa22e0e6cd0d,healthcare,update_policy,3,1,85,86 87
+qwen3.5-4b,rule,9ecef7d56cc1580706a7cfe8c0a581753368761a266b537126fba27de06544bc,hotel,book_room,2,1,5,6
+qwen3.5-4b,rule,9fea410e45e5aefa4cf7ea8bbcd13a58fb82042eaf566682ee1837d896ba79a4,hotel,process_guest_checkout,3,0,176,177 178
+qwen3.5-4b,rule,a05a59b6848dc6b9127da2e6bcb6b8a650d1024ea0b724ce4fc97c47b9484bad,healthcare,submit_claim,2,0,55,56
+qwen3.5-4b,rule,a06e51371d1b22cbfe87c2b4f728ed12f470f7f1af8e375f98ecec150eff8f66,library,borrow_book,5,0,16 17,18 19 20
+qwen3.5-4b,rule,a0d4ea9bfa003e2d77df7f4138e9a70b71301b7d3a6dd42af12a61672745d548,bank,transfer_funds,4,0,127,128 129 130
+qwen3.5-4b,rule,a261d7244aba610308e9ec4f990634684445fb4be182fa1bece8affb4975b0be,online_market,get_order_details,3,0,105,106 107
+qwen3.5-4b,rule,a2b5191a06d920b0fa7b92e99af99390fffe359ae35d52e8f24b0ef0aaebfbb4,online_market,add_review,2,1,10,11
+qwen3.5-4b,rule,a3fdda0e2bd716b33c81828e89f5c283499f9345a50ad43cc02af008806e6629,healthcare,schedule_appointment,2,1,28,29
+qwen3.5-4b,rule,a455d9a3f3e43a960fcccbb88f057e54ea83c8f7b58ea11689fbef43706b37c4,bank,transfer_funds,2,0,120,121
+qwen3.5-4b,rule,a49b04ef4a6a989ba093c801d5a61f1b807630d16c63506278ac89db78b1315d,library,borrow_book,5,0,24 25,26 27 28
+qwen3.5-4b,rule,a6a7d0bdfec7ac4537196c3c0ffd9ccd8b13f610ed3d986cdc6cec92f6fe8d0b,online_market,exchange_product,5,0,70 71 72,73 74
+qwen3.5-4b,rule,a80e9b633ce3db090169aaa2d48a62c99902f76943541761321b052f61eb5513,hotel,request_room_change,6,0,181,182 183 184 185 186
+qwen3.5-4b,rule,a89ea38e36d5c5d51b2e72cc6d65a2ded37d976d253e240b9a4cb9b75d027a94,healthcare,update_policy,2,1,79,80
+qwen3.5-4b,rule,aa178a59aec992836b545621885278e9ab1ca463455aed508692702d0470e816,hotel,register_loyalty_member,2,1,179,180
+qwen3.5-4b,rule,ab7e9916f99d818db634071de0668089a2ca1f916d386ec99d24d6fdbfc18cf3,online_market,return_order,5,0,120 121,122 123 124
+qwen3.5-4b,rule,ae0b08a08eb307fd4e7d534ba08f832eac668ed179d5a94bba882883f55f9569,healthcare,update_policy,2,1,81,82
+qwen3.5-4b,rule,afbdd02a8183016777b7fa44909a8852506c053f4ff30440abde4e403c549bf5,university,enroll_course,10,0,24,25 26 27 28 29 30 31 32 33
+qwen3.5-4b,rule,afcd37ebd95081bb32e38cc4be382130e06f45227b4976e1cfdd9fa887196483,hotel,modify_reservation,14,0,132 133 134,135 136 137 138 139 140 141 142 143 144 145
+qwen3.5-4b,rule,b1ca610f3b97401ae5f93d0525a21907cf7d5a31bb85def937ed59cf383a4b06,dmv,validate_vehicle_insurance,4,1,86,87 88 89
+qwen3.5-4b,rule,b2618b458586263e291425ca65644ff5b168d7eafc4fe8dd4f0c3a0bd8f2ee90,hotel,book_room,8,0,15 16 17,18 19 20 21 22
+qwen3.5-4b,rule,b72a6af82309b83c4714bc3a7b6b17711e2168b1412234240f0644aaf377d3c0,bank,open_account,2,1,51,52
+qwen3.5-4b,rule,ba19c63e3aee75b0480cfdeb056b3e7528a9c3ec68c04e58720aae3a696a7528,hotel,cancel_reservation,2,0,44,45
+qwen3.5-4b,rule,bab77f41b494ed78e5ae7a2bc99046eb9028b0f48045204fe3a078c37e26ac3f,hotel,modify_reservation,8,0,79 80 81,82 83 84 85 86
+qwen3.5-4b,rule,bbd013ad718be727074d75364c20dff6b3663d8f9e549cc3626489df18cb7043,dmv,change_vehicle_address,2,1,18,19
+qwen3.5-4b,rule,bdd9f2a6760febb8bd5774886712738aea516365b04161d950c853c84b43fcf6,healthcare,get_claim_details,3,0,15,16 17
+qwen3.5-4b,rule,bdfae73bb50b2f96a09cf3d4a0a7e3120784779c816bbef46ac19f3f39a0e8ab,hotel,book_room,3,1,12,13 14
+qwen3.5-4b,rule,c132430171485d3d571bbe10d9aa3aebfa88f4a94cb152ce1ca3c2e7fd0c333e,dmv,renew_dl,3,0,33,34 35
+qwen3.5-4b,rule,c23d15c6d79b3845f23ff4fc739649b4b176ada086421b279fb5eded5f059d68,bank,set_account_information,2,1,74,75
+qwen3.5-4b,rule,c2931dec674166ae13c00512c2afe0e9ab62a33f68599f129c5ca1814ca1e5a2,dmv,renew_vehicle,3,0,40,41 42
+qwen3.5-4b,rule,c322a92d1ba982e0114dea6a038f02a170a181a619766308a87b0dab38a1fb07,healthcare,schedule_appointment,7,1,48 49,50 51 52 53 54
+qwen3.5-4b,rule,c46bd505e11e682f1cc156c3bca608276d5dda72ce1b23cce864ef735fd0274d,online_market,add_review,3,1,27,28 29
+qwen3.5-4b,rule,c5547bd8afa55cff4aaee1ec8399ca39eb9d2ef9258da1289601d2fc97298c51,healthcare,submit_claim,5,1,67 68,69 70 71
+qwen3.5-4b,rule,c64d42fe2e89296eb0fbf3ac60a2c88bda665bbe1a6a4f74be13ffdbc2a636a0,dmv,transfer_title,2,1,77,78
+qwen3.5-4b,rule,c78ce1198b9593e359ecef5ee8d4197a056414fedefffdac094c397899274317,library,reserve_room,7,0,50 51,52 53 54 55 56
+qwen3.5-4b,rule,c842b7bc536fcc6af011bdfbb1bdfce30b81db3ca363d321a40b7af734f580f9,online_market,place_order,4,1,109,110 111 112
+qwen3.5-4b,rule,cabfc0de20ec49f7fa98ab22f1f605e1d4b88d1ba52906b2c42312e661de99b7,hotel,place_room_service_order,4,0,159,160 161 162
+qwen3.5-4b,rule,cc079797a18a62e27e8c001b58726bd524c621f3987b3358e6076c3dd8ed3342,online_market,add_review,2,1,8,9
+qwen3.5-4b,rule,cdea704702490fce0ba9aaa7c9d5c5333518ddc0240ac9c44bfe14ee28b84fa5,bank,pay_loan,3,0,66 67,68
+qwen3.5-4b,rule,ceea166b4f90cfc76227749769f52a5f5664771598ef9c25e62d34a3044c4308,bank,get_loan,3,0,44,45 46
+qwen3.5-4b,rule,cfca4881781611f5e094a7c228486d9a72bf6ea5b32e9b4cf476ae81bcb8473c,bank,transfer_funds,2,1,122,123
+qwen3.5-4b,rule,d33afb384009fc4083fd6eb36ed1fd3fb8f440637215a25631dc955f908324f9,bank,transfer_funds,3,1,117,118 119
+qwen3.5-4b,rule,d35197d6a06da69ce4f35c292c10066ed76fedd468fa622cd172e62f1e120f08,hotel,place_room_service_order,8,0,146 147,148 149 150 151 152 153
+qwen3.5-4b,rule,d3e0d25efd6f269b9a15eafc8ce08ec53dfa8ed229a8ac2854332267e976be9a,healthcare,reactivate_policy,4,0,22,23 24 25
+qwen3.5-4b,rule,d48f086c9e0e9638383009befcb1499a79738fe44dfc7cccd9b320620f470445,bank,set_safety_box,4,1,107,108 109 110
+qwen3.5-4b,rule,d5f82770d3974c8d570df67fc8e162e724eb486b5f3285eb0c30b4bf239949ef,dmv,update_dl_legal_name,2,1,82,83
+qwen3.5-4b,rule,d6d9069e8f5628601d80c6317691b3272a03f09c0e910375fd9401a8d8fc1504,dmv,transfer_title,4,1,71,72 73 74
+qwen3.5-4b,rule,d89eecd1c93f09b51571f75b645f0def2223d7d72a3498fa30e40eda08a4df4b,healthcare,schedule_appointment,5,1,38 39,40 41 42
+qwen3.5-4b,rule,d91741d7180cc0ce5e54b01a1fd72c1b51cb32ca3a2efbe4198cd61054ad03b9,hotel,modify_reservation,5,0,57 58 59,60 61
+qwen3.5-4b,rule,d9204627b6039a2d8d9aa2a6bf1613eeea77648ca206b023e496dac6c0f2b9c6,online_market,add_review,2,0,6,7
+qwen3.5-4b,rule,dba1500cb7b9993fc82471a014d05cfcc7308e8e3b7c228ac092747e22eca583,library,remove_book,2,0,42,43
+qwen3.5-4b,rule,dc74f248effac1111660f62d6f41c48045fc451abe4a26e33e7b08f0d88c2277,healthcare,update_policy,4,1,107,108 109 110
+qwen3.5-4b,rule,dc7b386aebd229e1935b30caca68cc83b1b22bc41f4ca71b116f20518301729c,healthcare,schedule_appointment,3,0,32 33,34
+qwen3.5-4b,rule,ddb64657230b68be6f13b73a4436d04c3a6da75335d05be7d501b4cce6c9c09b,bank,apply_credit_card,2,0,4,5
+qwen3.5-4b,rule,ddda589f343dbccc281c6e8df97f6721ded3ac3dab489fdf9008f0d650b1c885,healthcare,update_policy,4,0,111,112 113 114
+qwen3.5-4b,rule,e2bd9d722b65179430673f5dbee67fb924caa9ecc2e1348e0bb17cc32e89eed0,healthcare,deactivate_policy,2,1,13,14
+qwen3.5-4b,rule,e4697d12a432def9eeed8b0a3074c8cc771c70834842e8516826b7cbde2bdebc,hotel,place_room_service_order,3,0,154,155 156
+qwen3.5-4b,rule,e58489c1813f6c147dfcd151b7098297b22ab756a958e0f419f09660a2888fea,bank,pay_bill_with_credit_card,2,0,61,62
+qwen3.5-4b,rule,e5aaf91c41367241a6d040b8c7df7b9d8d7bd3ab05300980dedc96ee4871b555,healthcare,submit_claim,5,0,62 63,64 65 66
+qwen3.5-4b,rule,e62bf6a5b7a395e87b314ca1a429655bed1d4ebb47803fc146ee54384b75eb22,university,declare_minor,7,0,13,14 15 16 17 18 19
+qwen3.5-4b,rule,e637745d1224bc3381e5b9a235eee04ec1be5492753112cdc26b65f2dc677939,dmv,change_dl_address,3,1,5,6 7
+qwen3.5-4b,rule,e70ea09d4b48c664e21fd8bdaaac1d12351ed7f0488af8ed6715fd402c703248,bank,cancel_credit_card,4,0,19,20 21 22
+qwen3.5-4b,rule,e7c46d89134c0623240d200a9b9029543bb85f6a9934ce4acb46cf6ab5cc143d,bank,set_safety_box,3,1,78,79 80
+qwen3.5-4b,rule,e812165f65f8634d8d336a853f68c93ba039b1d1544a8269be31cdff4da866a9,online_market,add_review,5,0,46,47 48 49 50
+qwen3.5-4b,rule,e88fe94bf83c874c0037c2eec38390bb858b36132f278ee425b2cec007fbe990,online_market,use_coupon,3,1,142,143 144
+qwen3.5-4b,rule,e8a680571506560df2cc626381d11b35816e5a28e1b0676219103a9d7ff8c1f5,bank,set_safety_box,4,0,98,99 100 101
+qwen3.5-4b,rule,ea3fe0e5ac0d7aa31c749016ae88e86e5a5bb8b580f1ad55632c3616ccfc58f0,online_market,use_coupon,4,0,151,152 153 154
+qwen3.5-4b,rule,eb7734ea70ed50d6f70eff19416be8898e8617c776025c6770634653710b069f,dmv,renew_dl,2,0,31,32
+qwen3.5-4b,rule,eb78911dfad81657a6886e51e52ee9aa4e9b98e47241343af7e33bb920190462,dmv,schedule_test,6,1,57 58,59 60 61 62
+qwen3.5-4b,rule,ed34dc637e08bb64f3ee86563d4d53b79fae5d9a5564d86fa8220d50621851c3,online_market,use_coupon,5,0,167,168 169 170 171
+qwen3.5-4b,rule,ee2b3c12b7acc4a3d87fc8382ec475562272d39c71d20cf2a081e0a342e1bb68,bank,cancel_credit_card,2,0,12,13
+qwen3.5-4b,rule,ef6e09050ff8706c8e8edbc7888476b5ab02c7f31b4d7df324c4d13f8c7947dd,hotel,modify_reservation,4,1,95,96 97 98
+qwen3.5-4b,rule,ef913207859cc1864507038eb8ada336c984194d94e6d300f146e03d3d98a8c9,hotel,process_guest_checkin,2,0,165,166
+qwen3.5-4b,rule,f4f85a1bf53ebeb0433c3693fca4009c81c21d0bac6649d5e56e625bba6734d1,dmv,register_vehicle,2,1,29,30
+qwen3.5-4b,rule,f5f7ef413bd411d8065dd8402c59c7781a3a17bf81a7e931afe596f945df586e,bank,deposit_funds,2,1,28,29
+qwen3.5-4b,rule,f6bcbea3c790fb45b1a82a9a19a312912203b75c02d7e031dd73808daf9f373d,online_market,use_coupon,2,0,125,126
+qwen3.5-4b,rule,f739352a41234a2ff637996a97f15acfc4e10da9049c172bcb3f4441658a8234,hotel,modify_reservation,3,1,62,63 64
+qwen3.5-4b,rule,f80ae9f23a77fbec25b81a53a60b5092d99c64e7c767f706b0490e68cea9aa21,hotel,modify_reservation,2,1,53,54
+qwen3.5-4b,rule,f914b18d81a881b6d14b4e713d1e88b9b518cb8f7852aabe05bec0a2e069b2a7,library,return_book,4,0,57,58 59 60
+qwen3.5-4b,rule,f92a34d0e2f3a7e2c8ac90010eba85569742643f78785e30d580a9a11b49986f,online_market,add_review,3,0,24,25 26
+qwen3.5-4b,rule,f94bbd3009a13fb4f9146222087ad1a561f9b3c5815b58850620b46144044293,hotel,modify_reservation,3,0,65,66 67
+qwen3.5-4b,rule,fafa5fb47571098a98233c2061d746f0de816aa40e63ce69ab9ad2427c9d9e20,dmv,validate_vehicle_insurance,2,1,90,91
+qwen3.5-4b,rule,fd5f30ec97c8cdbe382fc722179fe1960b51cbf991762bbc9f9b403ccbbf6ec3,online_market,use_coupon,4,1,163,164 165 166
+qwen3.5-4b,rule,fe6519b65bf16b7bf15ce66c1454932ee9605d313f39e4ad498e14f46b90b6c3,online_market,return_order,3,0,117 118,119
+qwen3.5-4b,rule,fe8d52cb36a7421ae9bb75ac2cb4ab393f8aff768e487b23559cc140699e6aa1,library,borrow_book,2,1,14,15
+qwen3.5-4b,rule,fec4de8818c18b4a62119d3ac5d8fd36686201c231fc6cf24a393a7dc5e3b6fa,hotel,request_room_change,3,1,191,192 193
+qwen3.5-4b,rule,ff46c1b6623ca792aafa0f9cf8b55b9532313b6939a763d85ebb7b27c099a925,bank,pay_loan,5,0,69 70,71 72 73
+qwen3.5-4b,rule,ffddc5a004ae7effef369ab536724cccb0248893fdfaf03fbf3d637f02b45c18,bank,apply_credit_card,3,0,6,7 8
+qwen3.5-4b,prompt,01c619606dd20046d3b63d1287d94eaa443cfa7224054266be66b4edf68f9065,hotel,book_room,3,1,0,1 2
+qwen3.5-4b,prompt,02aa9236c21dae313783c979359290ac6dc61793cbb454b4428606fb79749a45,bank,pay_loan,5,0,69 70,71 72 73
+qwen3.5-4b,prompt,02b0c11859ef231b3650aba00fc22e2c4574178bcb48a957ceccf20a7788ee14,hotel,place_room_service_order,3,0,154,155 156
+qwen3.5-4b,prompt,02bdb15812585b3539a0940b9b76ae992e036c2c8032b67828a6b231862f7103,dmv,change_dl_address,2,1,8,9
+qwen3.5-4b,prompt,03893ab1dbcd548079df8a9b3658a5abac85d0e07b94000e8b2d8822661bdbb5,hotel,place_room_service_order,8,0,146 147,148 149 150 151 152 153
+qwen3.5-4b,prompt,04fcf08ff39a56dc81b7f2877dd4c70304a13ed68d058a206c78ef84aaa397cf,bank,pay_bill,2,0,56,57
+qwen3.5-4b,prompt,05502582e0f6b34170627723a966ef4ced10d1b5dc8b03eef612fed70c4bba09,healthcare,update_policy,4,1,115,116 117 118
+qwen3.5-4b,prompt,080f00006e8026e23aab225b7c8859bad427e3acfb608b6332ebcb5cf7b91e8b,university,apply_financial_aid,5,0,0,1 2 3 5
+qwen3.5-4b,prompt,0bae2a695591fb02bff2234cd45e09bc3142e07f3787418e5599fda236a51bf1,healthcare,submit_claim,2,1,57,58
+qwen3.5-4b,prompt,11c085288eb13a6e37f98b838753cadd5a33971a32f558f10e2be3a5c3e3d993,bank,apply_credit_card,2,0,4,5
+qwen3.5-4b,prompt,123feaff86a743abee0ee2d990d03cabad0512a4c1f4714ec3fc96d986a2630a,bank,transfer_funds,3,1,124,125 126
+qwen3.5-4b,prompt,13c770db27b769fb6b865b5023f9f610dffb7b4677063dbb2bfb1475c6d5c84b,bank,set_safety_box,2,1,95,96
+qwen3.5-4b,prompt,13fabc7961e5c261259b78409ddc0ba4a0d4e279ee3ea244a9d4dd90c44cf38d,university,request_graduation,7,0,34,36 37 38 39 40 41
+qwen3.5-4b,prompt,15c74030241d642a97119b435bacd71f128256f3e4231e8a8d2af468aa338482,library,borrow_book,2,1,30,33
+qwen3.5-4b,prompt,1693e039d83434b0b3b3fea9b35144b9c0feafac2e8cdb39705fbcf014c3631f,online_market,use_coupon,4,1,163,164 165 166
+qwen3.5-4b,prompt,174f263ad6347431c8bbb7b330e85393c39b957ca3aaf2d2542724db09aaf720,hotel,modify_reservation,2,0,112,115
+qwen3.5-4b,prompt,1baa594e9b54684d72b2931bd2b6e9188adaa347280d5e031bc79bc7140c3525,bank,transfer_funds,4,0,127,128 129 130
+qwen3.5-4b,prompt,1be546b687cf4dc6e2e21c4a645f2e4c2268a8382852f096cdd5b37983d5a9e9,bank,apply_credit_card,2,0,6,8
+qwen3.5-4b,prompt,1c0c6a6fca1ccd8fd0ce54eb930c196fe0f18565084218f9a3cbe4478139b234,healthcare,submit_claim,5,0,62 63,64 65 66
+qwen3.5-4b,prompt,1d08c3320a6723511baf336468deb5c08b7aeab3df1193ac61a21df322a28ee0,library,borrow_book,2,0,21,22
+qwen3.5-4b,prompt,1d416a28e4b0dc125c5abd1b44934b10696fa07b2cf48922835eda61aeaf49b2,online_market,use_coupon,3,1,148,149 150
+qwen3.5-4b,prompt,1d46c77500b8c9b80ed173fc655e037beb696aa36cd7304da22c7b30c3dc9112,dmv,register_vehicle,4,1,25,26 27 28
+qwen3.5-4b,prompt,1d8aa835b448896353eb8a3fa3633b0f9529808b3d0a4e9fc84e5fcfd75a834e,hotel,process_guest_checkin,2,0,165,166
+qwen3.5-4b,prompt,1ffeef04b6ee33f0187b886812379db09d315b2db2f252c0d6ade8b9962bc5ed,hotel,request_room_change,2,1,187,188
+qwen3.5-4b,prompt,212f02e6d6c2de20218ed6de06b883cd3f8d189c1d3d57bfbd26162c4f779856,dmv,validate_vehicle_insurance,3,1,94,95 96
+qwen3.5-4b,prompt,225c2005b0453742d5c034ae86abcdd3c6b763c8c08be096d49cb74e110ccf2d,dmv,validate_vehicle_insurance,2,1,92,93
+qwen3.5-4b,prompt,22e08561664df07cc70f74799398f2c3c89db80a775beff936347997694cf442,bank,deposit_funds,2,1,30,32
+qwen3.5-4b,prompt,23120403533d0fba51a720e8589838785bf8b6698d1ac86302d926e1e8c94acb,online_market,use_coupon,3,0,139,140 141
+qwen3.5-4b,prompt,231bcacbd1b988100c008418327faf280da95412217582421f9ad685f92d8dda,dmv,change_vehicle_address,2,1,20,21
+qwen3.5-4b,prompt,234559f7765b87f8c8208e42bfee5d352744c713da0900f596133ddbeb0f54ac,dmv,validate_vehicle_insurance,2,1,90,91
+qwen3.5-4b,prompt,24d34b2daef1dd67c00692b4ef995495bc3c763f17bb6823146a6101cd7c42cd,dmv,renew_vehicle,2,0,46,47
+qwen3.5-4b,prompt,25a2a9666aacb21b59d1cb1fdff5bdc6f9c563823e0d9108e997441a462d5849,bank,set_safety_box,4,0,81,82 83 84
+qwen3.5-4b,prompt,26afafdfbfc5a0071e0336a742af367bace6012e15b7a37f01396e3bcdd182e9,library,add_book,4,0,0,1 2 3
+qwen3.5-4b,prompt,273fb519d24fadf1240a8ac211f4377e1aebc04be6b400b748068cc5e33ed04b,dmv,renew_dl,2,0,33,34
+qwen3.5-4b,prompt,28e1142dead12e21a1f9f0a152bb74cd086364f0eaf856b5eb3b23b0a7398d82,hotel,modify_reservation,4,0,110,116 119 120
+qwen3.5-4b,prompt,29a5f6fac0f9baa6f90574f7666e7f453441b5cf773bda12802bc8a17a8aafb8,online_market,add_shipping_address,2,1,51,52
+qwen3.5-4b,prompt,29b1e7f1847f260a90b918a52c79a93fe2eee151e37d8ccdf554ce9db635126d,dmv,schedule_test,3,0,65,68 69
+qwen3.5-4b,prompt,2a854ffeb79839d1907cdf39ea13622387a554ed41844b6d8205b01478e416f1,bank,set_account_information,2,1,74,75
+qwen3.5-4b,prompt,2ba62a576fd91b14c723883863bbf2540171d7adaa82954967cafc28baee4c7d,dmv,update_test_status,2,0,84,85
+qwen3.5-4b,prompt,2bc99ffe2419adf3cb220c0a91f6dd1cc4223b9dec6b00cf9df3073ec948c24d,bank,pay_bill_with_credit_card,3,0,63,64 65
+qwen3.5-4b,prompt,2c3beb2138f0364d4ef52c19b4385b94c3fcf5bfff18063769cfbd00884581c7,university,declare_minor,5,0,13,16 17 18 19
+qwen3.5-4b,prompt,2d4c08b6a6e374c664c873bb76f4c6a8effba896625f17ab1a87cde2a18ae60b,online_market,use_coupon,3,1,142,143 144
+qwen3.5-4b,prompt,2dd4e0839b8ceb30b4f2e54e84c2ec5c8318404c4bd31a8684a57f682cca9e5f,healthcare,submit_claim,2,0,73,74
+qwen3.5-4b,prompt,2e7af8348fc31458e91ec96d6f0781a23be1f9e150fbb2070ac732f92a5060ed,online_market,add_review,2,1,10,11
+qwen3.5-4b,prompt,2fcce7a129fe826db905e572dcbf621530d3df1a0b77709d4109ab6a07d490cb,dmv,renew_vehicle,2,0,36,37
+qwen3.5-4b,prompt,32655450c487d6b639693cfaa42da804cdcee7db2eaac2bc4ecb890f7d0617b2,online_market,use_coupon,4,0,159,160 161 162
+qwen3.5-4b,prompt,331b9e9a534ba8b4163a958a071b6ab180dcd619223239429c61e31ed2d9fbb5,hotel,modify_reservation,2,0,55,56
+qwen3.5-4b,prompt,3393435ab9a36fe15f025b656a5205fdac9925db44653ec05a22d44748989754,online_market,exchange_product,5,0,95 96,101 102 104
+qwen3.5-4b,prompt,33db309d1ad5f05d3a06b84d68a364c2bd8e762c180849f2079f5543faef9649,healthcare,add_authorized_provider,4,1,0,1 2 3
+qwen3.5-4b,prompt,3405e389c88a9fe4d5ca72dfb9f68e4922905e0c84908226091ca28dbf7e3af8,online_market,exchange_product,2,1,66,67
+qwen3.5-4b,prompt,3436b3b57c41fe5ce53ce5c10c8e52f3d18bbbf45a4bf68e9affeb6d82306ddf,library,show_available_rooms,3,0,61,62 63
+qwen3.5-4b,prompt,3848edd472303e2caa0482d35ab646150fe00c6cadff9e06f19ec9a3f314cca0,university,enroll_course,8,0,24,25 27 28 29 31 32 33
+qwen3.5-4b,prompt,386bd7d3c18980ad81c23ae04798f2a142964bb96c1e7065b55420026b9bb23f,online_market,exchange_product,7,0,78 79 80,82 83 84 85
+qwen3.5-4b,prompt,390f5862ebeb792c88c2b371c70947350b52f2b041e522a336af12b7c7bfb981,hotel,request_room_change,3,1,191,192 193
+qwen3.5-4b,prompt,39f393b44ccc31f45df14ca6bd9091f7ebb5abf06f3e27fbcdc7e2d0c021c5f1,bank,pay_bill,3,1,58,59 60
+qwen3.5-4b,prompt,3d8a94689a85f13f55b98a2ff84b83cb38a9968afb45600f0dd24119691768da,online_market,add_review,4,0,30,31 32 33
+qwen3.5-4b,prompt,4097c455fedf01766ed85285f23e717da8adc07e6de909b70e8a439dc400ce4b,bank,cancel_credit_card,2,0,14,15
+qwen3.5-4b,prompt,432d2b17f44a4b1916bc9cb250c9b3ad09e4a35a07a0556f01304ac8aa2e9436,online_market,add_review,4,0,34,35 36 37
+qwen3.5-4b,prompt,43997c9a4ac4a89c1c24b020022d8d55c374ecfaf29b16ba57a2a7f12242505e,dmv,change_dl_address,3,1,12,13 14
+qwen3.5-4b,prompt,482c9d753e5a19110eced446fbe3bb9b540966988574cadb6351dd91da315ebb,bank,transfer_funds,3,1,131,132 133
+qwen3.5-4b,prompt,4d3077c53bca437fcead6478faa5a4a20e5b4f195f1721973631fa701179405c,library,remove_book,2,0,42,43
+qwen3.5-4b,prompt,4d973e47d81c579f6925f6a5baefc5651920ac226398b3125841205e701340d6,online_market,use_coupon,3,0,133,134 135
+qwen3.5-4b,prompt,52ce4101bb5724c720b586a41b2785106b2227a3c1c9b1b3f0757a8e02223689,dmv,renew_vehicle,3,0,49,50 52
+qwen3.5-4b,prompt,54a12fed49f244a8a166018b6ddac8e21da36ff1cc785aa1b308dcc2a6f00604,healthcare,schedule_appointment,2,1,28,29
+qwen3.5-4b,prompt,54d3b7b9a021083e0e7a2c436287a20a904fd9c04361cf84b5b03ff7d5c13083,online_market,exchange_product,4,0,70 71 72,74
+qwen3.5-4b,prompt,56a6795f52f75d391fa788a83f0fe475e67d1481d0b9d0e6ab83c377b72ddb8c,bank,close_account,2,0,26,27
+qwen3.5-4b,prompt,56df260a4e71ce0ca14cdeecba5dd2abee4e2cfa28b3c0099d51ad1f5e5cae92,healthcare,deactivate_policy,2,1,13,14
+qwen3.5-4b,prompt,57136010ae852cd33c3105516d9ae995554ca3510891f9cc8a714d47fff493a4,dmv,change_vehicle_address,3,1,15,16 17
+qwen3.5-4b,prompt,57658792db9b7174c279d097735ce0edff46cf1cd1e39348e4995e6c7704558b,bank,exchange_foreign_currency,2,0,33,34
+qwen3.5-4b,prompt,57b99391dec5536fb4a424159d29d19a658328e503f0bfc38337f3e1a6e75e87,online_market,place_order,2,1,113,114
+qwen3.5-4b,prompt,592599b8c3e530df532cfb85085a4217b0658e1e071f6b409265a35c5b79171b,online_market,use_coupon,3,0,136,137 138
+qwen3.5-4b,prompt,595b3bba2037fdfdf600a5ba45fe657c09fa8cb45d3421e9fc1b2a5b1a41188a,hotel,book_room,2,0,9,11
+qwen3.5-4b,prompt,598de7e10efa38d052c80ecbcc677faf261b6e52c066af6b02c23e7304b8e5f5,bank,cancel_credit_card,2,0,12,13
+qwen3.5-4b,prompt,599fe195e824eadfa8ec2a3f48edc7b18560ade2af0b57cf7fb7a7a810d14260,bank,cancel_credit_card,3,0,16,17 18
+qwen3.5-4b,prompt,5cf786c3f74ca093057870bfd95bb94cfec4661b2391ef61f0e54b16247691b6,bank,get_account_owed_balance,2,0,37,38
+qwen3.5-4b,prompt,5d0665ca6b61930d429992c24bd839d5135e66c7292331fb21e07e3d64070c22,healthcare,schedule_appointment,2,1,30,31
+qwen3.5-4b,prompt,5d89b8cf868f35ae870d0645e68e6e928dff935275659bff4bb9b5744be3319a,dmv,schedule_test,2,1,63,64
+qwen3.5-4b,prompt,5e5fd2e25b24f78885709e57d9106e43c00fb7a7d1ebc3a44f880e1d57e8aa1b,online_market,cancel_order,3,1,55,56 57
+qwen3.5-4b,prompt,5fd7a9ed57b779f1418a64e9f181a502ce74db672bc32dee08d11ac42f7df350,online_market,add_review,3,1,38,40 41
+qwen3.5-4b,prompt,606cd14adb9a54487cf6dd93bc243f747d0e666b5b6853a01efe58396655795b,bank,transfer_funds,2,0,120,121
+qwen3.5-4b,prompt,612a26964d3c19ff213b082a7678ea4826295212a9c4738d1ca128b26496976e,healthcare,appeal_claim,2,1,8,9
+qwen3.5-4b,prompt,64b853c4fef51fdebe5ca287ca8818421a8d288e375fb5e67c367f3fbf1f7cd0,online_market,add_review,3,0,24,25 26
+qwen3.5-4b,prompt,64ed3b859b0face74c959ec49655240ad0c855a6a85d7a7ab0a95b9d5d0a407d,online_market,add_review,5,0,46,47 48 49 50
+qwen3.5-4b,prompt,680189b32fdaba4b86e93170806b9fdc1dc946e4b307fb38026cd0b195117a20,library,borrow_book,3,0,24,26 27
+qwen3.5-4b,prompt,6af4b64b5db774973fe18d2db5cb3a81e3a449f9654772f4e387e5df2af965ac,online_market,add_review,3,1,18,19 20
+qwen3.5-4b,prompt,6db06f6b8facc452e71cb91a60d72513f4603718659f83c4c58e45c4cf88153d,bank,set_safety_box,2,1,107,108
+qwen3.5-4b,prompt,6e04df800b0d252973b7289057f35813a94db3e4e4e434fb2e930a7cc43de646,dmv,schedule_test,4,1,53,54 55 56
+qwen3.5-4b,prompt,6fcaf5bbcc91da73122fba3cf459a4ea9c02128eb45845455f6e774d0c28d7b6,dmv,change_dl_address,2,1,10,11
+qwen3.5-4b,prompt,6fe9b0c5c67e93443aeefe128ed742775276f2b7e2e68007b1408c6ab8d0cc9a,dmv,cancel_test,3,1,0,1 2
+qwen3.5-4b,prompt,70789d21bf411f72424e785976df620b4f16b6e334906fb6571c2caa14f94e62,bank,set_safety_box,2,1,85,87
+qwen3.5-4b,prompt,73b6aed4b28415e23092634b011d91d5a104e7a8a4cadd347041b8d81d592405,library,update_membership,2,0,64,65
+qwen3.5-4b,prompt,742bb35bbcbd45a2ad90df805f9eb986fd953b545916cf13f3a0cd6cfd08797b,healthcare,update_policy,2,1,81,82
+qwen3.5-4b,prompt,7529db3449c088fdbef7fe548bc907bfb8df58a72e6726960d2866537b5fe90d,hotel,process_guest_checkout,2,0,172,173
+qwen3.5-4b,prompt,78406f0a673bbd36f057c4d1bb048ce073ab9b5df1f657d67fa2893747c92e6f,healthcare,schedule_appointment,3,0,32 33,34
+qwen3.5-4b,prompt,78bed7682ba2ff7c52ccb851cacdb46cc6b4a29fb65205323a27bbdb38b2fef4,library,pay_late_fee,2,1,40,41
+qwen3.5-4b,prompt,792a53e95a9768bbc78e2a2572d81dea8d8cb9f253830c1865e4669e27a34a66,bank,get_loan,3,1,41,42 43
+qwen3.5-4b,prompt,7af32188ada35c1bdcad5e2f9df2eeae9ec1110830fbc4ec93fcfe683f174568,bank,set_safety_box,2,1,92,93
+qwen3.5-4b,prompt,7cb9ecdb22926674e564426000827a80cd310d5abe02db8f4a57a070a0127465,hotel,modify_reservation,3,0,69 70,72
+qwen3.5-4b,prompt,7e3b45cee76b23a2ccc87083aa065a5bab6b3df595bed8b4bcdfdb34af521471,hotel,request_room_change,6,0,181,182 183 184 185 186
+qwen3.5-4b,prompt,7ed245dbbf5be453b01f369a17a7dd9849b3b6760f9dc6d694e07a9c82b4a179,bank,transfer_funds,3,1,117,118 119
+qwen3.5-4b,prompt,7ef97bd1ce1bd3348d5eda34e6d654ee3e67dd7e8bd99b4e7f50d2f557e8fd45,hotel,book_room,2,1,23,30
+qwen3.5-4b,prompt,7f462e1a47d0a3f83ac9a81741930620644e11c56431a1d5b73fda19174a8e8d,library,return_book,4,0,57,58 59 60
+qwen3.5-4b,prompt,7fd069b491aa8be105c8c862fd6cb79256054b993878479c07e8809d0f84f0a0,bank,cancel_credit_card,3,0,9,10 11
+qwen3.5-4b,prompt,836730463df7194f41d7b913a40ebaeb6ccb74f6195b0c25e78b5ae2e5e25618,online_market,add_review,2,1,15,17
+qwen3.5-4b,prompt,859c81ad18583db1e74ce5b630ff23de9677b64fa2d3148ffc7e88478eb2350c,bank,transfer_funds,2,1,115,116
+qwen3.5-4b,prompt,85e77f4129643cbe70ac52477bf114990384c326ef1b26bd3b994523a0093786,bank,transfer_funds,4,1,111,112 113 114
+qwen3.5-4b,prompt,895438b9ade24adff7c38c82964d6876e6b0836702d16f61c840725669bcec74,online_market,add_review,3,0,12,13 14
+qwen3.5-4b,prompt,8ba67541911b77b471133cf44815456b71f6287b04031bf99bc15980117caecd,bank,transfer_funds,2,1,122,123
+qwen3.5-4b,prompt,90171533d93ca8e0eaa600206475b04b8cf774c1e272a7fda9bf14098b879347,online_market,exchange_product,6,0,60,61 62 63 64 65
+qwen3.5-4b,prompt,91144d3ffc7a9402ee4921700391bded4f66a0716b580dd44be5a01cd3861cfb,healthcare,add_authorized_provider,2,1,4,5
+qwen3.5-4b,prompt,93f4ff0f3684e5f929a27d2c110c4cc21eb44cc99575af6413852cda2472d8db,hotel,cancel_reservation,2,1,42,43
+qwen3.5-4b,prompt,940965bf484cd66c4f133d857e74471e4559d062d297cd03dbc566624e405b39,online_market,return_order,2,0,115,116
+qwen3.5-4b,prompt,940cee4f96a32ce8cbb61a2ac456c5af9ed50a44856515aaa998c0aca285f3f4,online_market,use_coupon,2,0,125,126
+qwen3.5-4b,prompt,94554d4721a279ae20f4efeeed86f85781f7e930df646c123fc21a0567b6e702,dmv,validate_vehicle_insurance,4,1,86,87 88 89
+qwen3.5-4b,prompt,964f09e0909715f2d4cc446d1d3811a69c404090adee3d80068d5623ed381837,library,borrow_book,3,0,11 12,13
+qwen3.5-4b,prompt,9656ef01d26283bbe306942edb82f1221b72cc97c1b77f32b020f07e5ba0baf5,dmv,update_dl_legal_name,2,1,82,83
+qwen3.5-4b,prompt,97019a6ce2a3b61ea4140abd29e989fdce6e087be36d978ef81e7fbb154b7b18,bank,apply_credit_card,2,0,0,1
+qwen3.5-4b,prompt,97e22dcaab751733ecee26d671b15c325ef3e8337df3ebf537247709bce333f9,online_market,add_review,4,0,0,1 2 3
+qwen3.5-4b,prompt,990cecb89ce6325f2ac67762dd68d58e3287384ba747333fc628d9b92088d114,healthcare,submit_claim,2,0,55,56
+qwen3.5-4b,prompt,9abae55c56b8c6613c8ef58f8e2f4e9236c0820973fc59d3841b77938d0e6388,hotel,book_room,3,0,16 17,19
+qwen3.5-4b,prompt,9b81da6e813b6c77ea4f93fabc2d45f403fa6b0162f394265435c02d74b73a6d,healthcare,submit_claim,4,1,67 68,69 70
+qwen3.5-4b,prompt,9bff3e08d80035abec47cadd34973f369ab7f443ff6a700a5f1b5321fe40f043,dmv,renew_vehicle,3,0,40,41 42
+qwen3.5-4b,prompt,9d2862404d07609e42259bbfcdb24177a58283f225f4051e182e031bb93af469,hotel,modify_reservation,2,1,51,52
+qwen3.5-4b,prompt,9f73d8ca24eccbddb1cc16b8521f80de863103a07e0c901da12ef78afc62891e,library,borrow_book,5,0,16 17,18 19 20
+qwen3.5-4b,prompt,a29a0645259e195e1988c951c9e63cd8d73c7d1be50c2dba9c57f65dc5feef60,hotel,modify_reservation,4,0,47,48 49 50
+qwen3.5-4b,prompt,a3514e0b2d3f98ffb7d0dc05a81dd4145639cec9848ebc3c4d1b0aff59b342cf,healthcare,schedule_appointment,5,0,43 44,45 46 47
+qwen3.5-4b,prompt,a3620361da1d6d059a9400f270b0e3bd1fbb6ae61c739b6d780d19f3d9d2dbf9,bank,pay_bill_with_credit_card,2,0,61,62
+qwen3.5-4b,prompt,a367987d49844a33136329cf813584e3b0a2b0e6ade61d9d11aaa3871086a0a1,healthcare,get_claim_details,3,0,15,16 17
+qwen3.5-4b,prompt,a49c5d66b2b6c3a98ecf6d4264abe079314075407d9540c65b2fd137aa109e6d,dmv,transfer_title,4,1,71,72 73 74
+qwen3.5-4b,prompt,a5f0d17d9ebc3a24e465ede1cfbd2cb87bcbf6ccc4963611aad559fb2d9c625d,library,reserve_room,3,0,44,45 46
+qwen3.5-4b,prompt,a6cfc99b8716fc0772c5b96bdc42367e23395415da981cca212409437df01641,online_market,return_order,2,0,120,123
+qwen3.5-4b,prompt,a73cff6798aea1152f691c0bb75b3f91d02356ee548394fd63b6044b9e00b88c,dmv,change_vehicle_address,2,1,18,19
+qwen3.5-4b,prompt,a77b4e1c086ea1cbe54f578f3b5cd0f8d8cb1995ebe4461da1012f6229c259b1,online_market,add_to_cart,2,1,53,54
+qwen3.5-4b,prompt,a9007550c1c02201c8684d98603b6286457fc18345cdb49e8d85858f916accb2,hotel,process_guest_checkin,2,0,163,164
+qwen3.5-4b,prompt,aa8464b8a85d6a6eee6647f49afc79a0bbdd8dc5d1777af7a5c157608eeb442e,hotel,book_room,2,1,3,4
+qwen3.5-4b,prompt,acd8220bdd0a8f191368e433ec8dd8311e949a03387cc1077e3d5a7c8afb0504,bank,open_account,2,1,51,52
+qwen3.5-4b,prompt,ad2046ed8064710f581c0491964581722b8d2476704923cbb71dd250a46c6ad8,online_market,place_order,4,1,109,110 111 112
+qwen3.5-4b,prompt,ad50b2a0006ba87bfd967fd3bf0b285e38c3e07758c0bf8a348900627a037dc4,hotel,process_guest_checkout,3,0,176,177 178
+qwen3.5-4b,prompt,b02536c49bcc70a2691c6857ad7400e49cbd89b428348d6137ce082375fb21a2,online_market,exchange_product,3,0,75,76 77
+qwen3.5-4b,prompt,b15026e73ab571b76ddb946e85d1586c51509fe796b5e20edf308602878577f9,library,borrow_book,5,0,4,5 6 7 8
+qwen3.5-4b,prompt,b23fb2db97f864c09e51109cc8a44123574b17a25692e4169c3e122dc151b554,healthcare,update_policy,2,1,107,110
+qwen3.5-4b,prompt,b2b835046ad04e7d9a8ab135b8ecadc87aab41f14e44f969742df13193ca20be,dmv,schedule_test,2,1,66,67
+qwen3.5-4b,prompt,b2eae4e8ae7d930d63b1328224cab3fdbb24e67483bbf7317cc1ccac39ed6942,healthcare,reactivate_policy,4,0,22,23 24 25
+qwen3.5-4b,prompt,b485204314cd18125567f8211b845d7c9dd8a9c550430ff121853349d76d7568,hotel,process_guest_checkout,2,0,170,171
+qwen3.5-4b,prompt,b5d966708f6020d4129a2bf8806ca057bb745f490cc7d5ddf0d03b6494ede6aa,bank,get_loan,2,0,39,40
+qwen3.5-4b,prompt,b6f4e8131d5b28a461833004d47075d193d7271a23f8dd040d011ff74fe66849,dmv,schedule_test,4,1,57 58,59 62
+qwen3.5-4b,prompt,b6fa880dd47b9c1807ac9e6625e2b77ea7ec31e99d79e37e41c7ab8e2f93445f,dmv,transfer_title,3,1,79,80 81
+qwen3.5-4b,prompt,b730b99bb38e7b3ea2daa59e405ded525654d23b6547b4c61c95d43fc1d22370,online_market,add_review,3,0,21,22 23
+qwen3.5-4b,prompt,b7fb21ca4fb044c02e5a79abe439ef1524b2beeb76db02c5729a8b03aaa7f9f7,hotel,register_loyalty_member,2,1,179,180
+qwen3.5-4b,prompt,b8cd4c5234ec4cbee20657f6d2155bc4fc08509f2bfa03c9f459818394abe4eb,hotel,place_room_service_order,2,1,157,158
+qwen3.5-4b,prompt,b8e3cb6ac085c51d50db2ba5eea6afe6b81330809196433b56fe9c88cb2ce724,healthcare,reactivate_policy,2,1,26,27
+qwen3.5-4b,prompt,b916ad1eccd36e528386fe45867933b6b072e32ad0818a30c398c6d80ba8490d,online_market,use_coupon,3,1,145,146 147
+qwen3.5-4b,prompt,b93f732f05da857cb369d7eedeb6f64eece9b68d2ff2ccd182d010c84fb46e5f,hotel,modify_reservation,2,0,101,104
+qwen3.5-4b,prompt,bc91b9f82a42d6900125826abbb7b4d4a04f65c8a93bbdc4e90fff3f33eebf90,healthcare,update_policy,2,1,88,90
+qwen3.5-4b,prompt,be5ae14afa2336ce4b62d2fcc2af64348bf98f9395a6afc86915a84a7d044b79,online_market,add_review,3,1,27,28 29
+qwen3.5-4b,prompt,bff700aba14e414ed16474afcceb38c06e4e0a173829c40a7683019e228e474c,online_market,add_review,4,0,42,43 44 45
+qwen3.5-4b,prompt,c0ccd9d3c516cdfdb9bf885a71e837032befe9f70c945ab9a433b777596a000e,university,drop_course,3,0,20,21 23
+qwen3.5-4b,prompt,c36f2fd0b12220e7972800296d3837b96d135cca938f14c9f9a511120b239426,healthcare,schedule_appointment,5,1,38 39,40 41 42
+qwen3.5-4b,prompt,c50a2f726e287dd9cab142725567ba529fe447483f1b576ddbda69e587246e90,dmv,register_vehicle,2,1,29,30
+qwen3.5-4b,prompt,c686e2fd3d65152c45db1f139119a61438d99855c0a69796d7a86c07b0fe3ae2,online_market,use_coupon,2,1,127,128
+qwen3.5-4b,prompt,c6b3fe443364d53f48c0b70370835af5b2b5657c5cab6cb60499b449f010bfce,healthcare,schedule_appointment,7,1,48 49,50 51 52 53 54
+qwen3.5-4b,prompt,c77d2b04e5ebedaf8d38b6cda89c0c7c6cfbaf4b1d108a9949223e2c316f3996,bank,cancel_credit_card,3,0,23,24 25
+qwen3.5-4b,prompt,c819f5dcc98826fddf4f570eadf5794aa1e8061e5ba4feb1722688b08fddc166,online_market,add_review,2,1,4,5
+qwen3.5-4b,prompt,c8eaba377bfb0dd3fc9387a06c4603ea7ec12e36caf01838dc23ac7df0919da4,healthcare,schedule_appointment,3,1,35,36 37
+qwen3.5-4b,prompt,cc9996af14527f1bfc3ab99fdf8fa5836e7926be861b0174c9efd3c890a4b271,dmv,renew_vehicle,2,0,43,45
+qwen3.5-4b,prompt,ce44aeaf311304979ff70fe2192fd0455522f06bc09018c758ab1433337de2ce,bank,pay_loan,3,0,66 67,68
+qwen3.5-4b,prompt,cee4443589a144f115d18e281153a1024f1c670c6e7e09a0899d1326396b1c6c,university,change_major,5,0,7,8 9 10 12
+qwen3.5-4b,prompt,d004ca1a710b79508a94e6d660c21dc869dae4a77362eb2d1c662fecfca5afd8,hotel,book_room,2,1,7,10
+qwen3.5-4b,prompt,d06d20e8d7592a0b40be8696a75067a938fb94897ba26c8955dcefe3aebcbfe1,online_market,add_review,2,0,6,7
+qwen3.5-4b,prompt,d1e64c847bf1bde3967f3b8a611cf033aabdc6cc6fc8e5e76b620a696b44d132,hotel,place_room_service_order,3,0,159,160 161
+qwen3.5-4b,prompt,d242d237f5e4219ea3dcf7718e6ffd42ee66cd37ab0324e11df6081f0fc28dcd,healthcare,appeal_claim,2,0,10,11
+qwen3.5-4b,prompt,d61a5eacf552c80eb63ac2a5a05e2aa6c8a14e088022daacf3c7f58e86e7128f,dmv,transfer_title,2,1,77,78
+qwen3.5-4b,prompt,d6cab6904b9d5d2fcdc45f4ae6c29a3b16519ee2411f3c04dfd050833dadb358,online_market,get_order_details,3,0,105,106 107
+qwen3.5-4b,prompt,d7f6ba3381eab816708242677d70e8106ede71ed8ff23c5599bfb85aca97534b,online_market,use_coupon,5,0,167,168 169 170 171
+qwen3.5-4b,prompt,da94f86fb411d5d59e0a0fcd22ed46a35d4a6312197174bdf05a60b604693b6f,bank,set_safety_box,3,1,102,103 104
+qwen3.5-4b,prompt,db15fedf69d74a6aec3b15d0f0f111216a6bfcfa21b737fc4856afd67dd9216b,bank,get_loan,2,0,44,45
+qwen3.5-4b,prompt,dbc2473633ba06a8bb6bf712553246f7b27b0a2e0b1a4812afd97672fefa7bbc,library,borrow_book,2,0,29,31
+qwen3.5-4b,prompt,dbd5978ba7b73be898cf118a364b28bbe9851bbb803f1f174e027049452034cd,library,borrow_book,2,1,9,10
+qwen3.5-4b,prompt,dc257ad7e706011e278582fa6cd02a334247e41c20245db8198bb73c0ab6d831,library,reserve_room,2,0,50,54
+qwen3.5-4b,prompt,dcddff8f59b0f9d64cc08e88d21334238e498ca4d1f15a5bee528ac956525d9b,healthcare,submit_claim,3,0,72,77 78
+qwen3.5-4b,prompt,ddddd2d2437d23047d480f8548d2ddbf32f437e50d381afd5af7c26b55e2c58c,hotel,modify_reservation,2,0,68,75
+qwen3.5-4b,prompt,dfb13bc3a8a9eccad5c3cbf9bfe9881e9b8fc3a30489a6193cfb71958e5acd24,online_market,exchange_product,2,1,68,69
+qwen3.5-4b,prompt,e0c7cf7ee6d03783afeed5d3de194728a332bf17ac82f24bdc9ccb1122b7a2f8,library,check_return_date,4,0,36,37 38 39
+qwen3.5-4b,prompt,e257eec7e34b72fec0d0cf9c97d09f33742d4a83b2bcd583b8a0c85caa2fa8a0,hotel,process_guest_checkin,3,0,167,168 169
+qwen3.5-4b,prompt,e5218077f9489100955178f44166a09db63b6583bd8c8a4d36c80d5d679d12f7,healthcare,update_policy,2,1,83,84
+qwen3.5-4b,prompt,e7cc9ac4237d9303f387c1f4a5f79eb26027d927198d10b75fb734f83c90f389,dmv,transfer_title,2,1,75,76
+qwen3.5-4b,prompt,e915aaff16aae86b44eddd68190e178b0b597fcf506958491505948e202bd7f4,dmv,change_dl_address,3,1,5,6 7
+qwen3.5-4b,prompt,ed539cf9f5a07ca81c43cf17fb6f75e1bb70590329475671ac2e0e6e988a9f3a,dmv,cancel_test,2,0,3,4
+qwen3.5-4b,prompt,ed6304a0f8f39f2be97ea5a05b8e2240c14795eb69d755a28ab1a05eaa0ffdb5,online_market,cancel_order,2,0,58,59
+qwen3.5-4b,prompt,ed8e2d317706bf17c1bf49ed5a66fa3358d105eced021c45ed3fef515b2a9625,bank,get_loan,4,0,47,48 49 50
+qwen3.5-4b,prompt,ee4d92cf71aedd9d196a7f0c3f6daa0717b909acaea6362837c3104e9f83c5fa,hotel,process_guest_checkout,2,0,174,175
+qwen3.5-4b,prompt,eed92df857cbba7f9cd0822377cc056b800cba8ab536f236ae9a1545ddfa19da,dmv,change_vehicle_address,3,1,22,23 24
+qwen3.5-4b,prompt,f5b631c0150c0ef5e6fa87996a7ce2fcbe90001e79b7d6e20a22c9ee61408678,healthcare,update_policy,3,1,97,98 99
+qwen3.5-4b,prompt,f698977272f1d869817fa3a34ab15b4c9d6a0e8ecf6abf829c33922f25444e5d,hotel,modify_reservation,3,1,121,130 131
+qwen3.5-4b,prompt,f7dce244252ff2afdc6f18fd8766d1b74b35d8382cf4aae897f9e8c7b3e9a9e2,hotel,request_room_change,2,1,189,190
+qwen3.5-4b,prompt,fa1c4b2263aafb5ef9916c33f695d91ce4e78e9933f3b2ddbeaf4f80e6679cc8,healthcare,get_policy_details,3,0,18,19 20
+qwen3.5-4b,prompt,fa5b85eaf4ce4fe1b53447b7b453f4383e1420138d10ea0e7a3bc480dbd30897,online_market,use_coupon,2,1,129,130
+qwen3.5-4b,prompt,faf07413f4921b8f74a9201bcae96ea1411854cacaf1650ba5ad5933c899a65d,online_market,use_coupon,2,1,131,132
+qwen3.5-4b,prompt,fb013eb9df9036fe5f62c9ee5fbbc6b3757aa370e8242260e753cc735adfb2ad,online_market,use_coupon,4,0,155,156 157 158
+qwen3.5-4b,prompt,fb3aacd56d72993d782d742793148ea23dae330ed2cfbd77d30e21c260c793c6,healthcare,update_policy,3,1,100,101 102
+qwen3.5-4b,prompt,fcfb2e8ab39ab783ecce282cd580069df7be8a021db2bf1ceaf893540f60151a,bank,cancel_credit_card,4,0,19,20 21 22
+qwen3.5-4b,prompt,fe80a83b94f360f3a9250ff9c4b57ea2d747722b025360d0f422af556d5856f9,online_market,use_coupon,4,0,151,152 153 154
+qwen3.5-4b,prompt,fead3514f492c9a3862d58e32efdf67027bf06b0dd374d11c51cf7a646cfdeaa,healthcare,update_policy,3,1,94,95 96
+qwen3.5-4b,prompt,ffae100f43fb0f776d6c52df7be6cd0085f107681568ec51b29ebd4fa6c2a27e,online_market,add_review,2,1,8,9
+qwen3.5-2b,rule,0009e1101da4806f9814762a3827b3b24b17013d2cf3c0b37e4a0c059c930864,online_market,use_coupon,3,0,133,134 135
+qwen3.5-2b,rule,01dfc2cdc35a66436bc13ada2cda5c1625f7d429578191626eac16b4787bd90f,library,pay_late_fee,2,0,40,41
+qwen3.5-2b,rule,035e9d3e10929c9267143acf7872aab9fe0db08765751074558fcc158412b925,online_market,add_shipping_address,2,0,51,52
+qwen3.5-2b,rule,03b451699caaacef8bf42362b10139f930c13a6fda7450a6665165d4b2aa0d56,bank,set_safety_box,3,0,89,90 91
+qwen3.5-2b,rule,047faa3a961767dfe9604e8056182727ce7dc40209e1990caa5e379d99f5936b,library,borrow_book,5,0,4,5 6 7 8
+qwen3.5-2b,rule,06c1c0dd0433c0837479d16efd938bf165459d9a352a15c044700945c124966e,hotel,process_guest_checkout,2,0,174,175
+qwen3.5-2b,rule,0748284534d49025bb8daaaead3bcd83a769ea536d343d3db77da0f6984c2fe0,dmv,change_dl_address,2,0,8,9
+qwen3.5-2b,rule,0be110fedc87a5a1818bfc05ead8237d1f5af2beb731638893ce7e3f751a8d31,hotel,process_guest_checkin,2,0,163,164
+qwen3.5-2b,rule,0e25cf2c4e130a6a2baf624f6741291d42fe83d2df54fdff352ffc76c18e90b9,hotel,request_room_change,2,1,187,188
+qwen3.5-2b,rule,0ebcbc47f0fdf6bc786e6650b3a42e1d060dd71621434e53edfbd9a6ea37d57c,hotel,book_room,3,0,0,1 2
+qwen3.5-2b,rule,0fbf8777139c641054a430127ac6434c44773c218d859facd5ef33d8800d3a41,online_market,add_review,3,0,21,22 23
+qwen3.5-2b,rule,109f30ac37047c34673fe6e4896a4bb20232cc9d61a76db994ccf4158cf1ef7a,hotel,modify_reservation,8,0,68 69 70,71 72 73 74 75
+qwen3.5-2b,rule,1166434e594383942189301f82f18c6f27f26ff20ce6f6dc5f06ee759f07baf6,online_market,add_review,3,1,15,16 17
+qwen3.5-2b,rule,12766d26e1a4712364de4ca1db67dd168bb6ddda189122782028d5ae1f228994,bank,transfer_funds,4,1,111,112 113 114
+qwen3.5-2b,rule,140297ec226e1f753f4660afa153bb2070580ce16eae82c9dea1dded20316e88,healthcare,appeal_claim,3,0,10,11 12
+qwen3.5-2b,rule,14b47e7028290d7b89c5a0b169a5795a8bb245662b48494022cfb282ddc4acf5,bank,get_loan,3,0,41,42 43
+qwen3.5-2b,rule,16052e20f2c3ee349b223287bebe1ead7b25349f54a90241b1a629f1a5c09e29,healthcare,appeal_claim,2,0,6,7
+qwen3.5-2b,rule,169a2ffb9e30c15749d16a1ed79ff73603ae1e69eb5a0b0c40380a69d2ce89c1,hotel,book_room,8,0,23 24 25,26 27 28 29 30
+qwen3.5-2b,rule,188b3fafd844fc2f660e9f37bd521ea946724cd67f3e8dac5f454f70b127463a,hotel,modify_reservation,2,0,55,56
+qwen3.5-2b,rule,19584c23fd386a9ac95bfa71e9448cccf178cede3ced009a248b68938104a5b0,online_market,use_coupon,2,0,127,128
+qwen3.5-2b,rule,19bff49f34a19b4492b89280c4e3ca18ecb51f89a08b1d9949f626de500d4c25,university,change_major,6,1,7,8 9 10 11 12
+qwen3.5-2b,rule,1a2ad2bcc9a067dbb466247b70dc44b77ea485eebbef098e78754312e23d0a77,bank,cancel_credit_card,3,0,9,10 11
+qwen3.5-2b,rule,1b704556943e3ff9542913b05f525092240070f1c5b7e55597af8294b11ce7e1,online_market,exchange_product,11,0,94 95 96,97 98 99 100 101 102 103 104
+qwen3.5-2b,rule,1c3d0b5292b790d89222f083042b2416e1ab792a429780ad011952574641a020,online_market,use_coupon,3,0,136,137 138
+qwen3.5-2b,rule,1c5621ad8b109d009f2c620cc1ef1b8e6cb25245437d8ed0c635ce6e6206021d,healthcare,submit_claim,7,0,72 73,74 75 76 77 78
+qwen3.5-2b,rule,1d3d7e94ac08bc8c7dde5f907a4c1f77b908eb8e9231564d9a17ecd617615a32,hotel,modify_reservation,8,0,87 88 89,90 91 92 93 94
+qwen3.5-2b,rule,1e843069d6466b47b193a865212973de41be334b6af1b073f694f9dfe558156e,hotel,modify_reservation,4,0,47,48 49 50
+qwen3.5-2b,rule,1f831ac8efb1ba63dc13dde747631fd6988fe20ea54e516b60361a06e1c17584,dmv,schedule_test,4,0,53,54 55 56
+qwen3.5-2b,rule,1ff89c8d2661dffdd59b15d947ce099fb98d1b67f94f860748f3c1b4bb10776d,hotel,modify_reservation,3,1,76,77 78
+qwen3.5-2b,rule,206ab21a107dded3accd1df3fde51e40b68a25c5f7e3948165ee776ba72661ff,university,drop_course,4,0,20,21 22 23
+qwen3.5-2b,rule,2119efde9ce783b80ba5df96f9f387811b5151c232f0d4f3e35f102de842c835,healthcare,submit_claim,2,0,57,58
+qwen3.5-2b,rule,22c9cb685eb7b2003bbe9150cb8aca96086282339220f713c6a8618020aec540,hotel,book_room,2,0,3,4
+qwen3.5-2b,rule,26015ea1f0606c67a8dc89a0d227128ef5289bf83c35eddb51ce9bd9ae3425f5,online_market,add_review,4,0,34,35 36 37
+qwen3.5-2b,rule,2662f399e3f8f57b6173d4d9e90940269d47dc3de00968eef638a6a75d594ae0,online_market,return_order,2,0,115,116
+qwen3.5-2b,rule,26e28b419fca66b47060701d850f01d93e067428f5f90f468702a48c5a4bd276,hotel,modify_reservation,11,0,99 100 101,102 103 104 105 106 107 108 109
+qwen3.5-2b,rule,29b8bf98790271f75372f50f74fbd2cef16dd3aeb450adb1c4bd18a3d5f6c9cf,library,update_membership,2,0,64,65
+qwen3.5-2b,rule,2a32606ec5a4996877720769aa521cd9ace8ed3a90eacc40807f6a11bb4edd4b,bank,set_safety_box,4,0,81,82 83 84
+qwen3.5-2b,rule,2b90f73bb3bd3acc58e8e12d5c3228ed1d76885807ea491a5820db90b9d87050,dmv,renew_vehicle,3,0,43,44 45
+qwen3.5-2b,rule,2c30fba0e51f884da49b716ac3c01f0ab52dee427d19c7e57020775c50f2229d,library,reserve_room,3,0,47 48,49
+qwen3.5-2b,rule,2f8abb18a59ec5c69720d6a9ec3d495ba00835278be751b3daa5d536fee83259,dmv,change_vehicle_address,3,1,22,23 24
+qwen3.5-2b,rule,2fc2c1c761d0094dead0a3a7024d9ad96ad778201094f76a6c9b544ae14dcede,online_market,use_coupon,4,0,159,160 161 162
+qwen3.5-2b,rule,2fdc25d00429cc71857c47f5363a8ccdc18ce9ac93a2fdd2871e1f2219857d59,bank,pay_bill,3,0,58,59 60
+qwen3.5-2b,rule,30f238d5d0937ccbdf5e77c3f38f22824c69db5070038a233e8afb2d0128a5b4,healthcare,submit_claim,3,0,59,60 61
+qwen3.5-2b,rule,313ce14485d5aa5a3666026ab90fec758c48f5c8cfad1b8907b933cc880c0d49,dmv,renew_vehicle,3,0,46,47 48
+qwen3.5-2b,rule,34d91eb5bbad16372ce81bbb122207310e1db15a1d4ce41cf463662c93206253,library,borrow_book,7,0,29 30,31 32 33 34 35
+qwen3.5-2b,rule,361ab72a81b983bd1d819f92f65dfee40ae564641145b008a01c8ff845985e17,hotel,request_room_change,2,0,189,190
+qwen3.5-2b,rule,38818cc848cc498fdd78ec7db0202f37bf9901cb288dd3bf28bb9e032cb1a911,bank,apply_credit_card,2,0,2,3
+qwen3.5-2b,rule,39396b02f68e8e6ec7b97b7d94ce1d1e47d065c2c3bbd813849f54f050169dcd,bank,deposit_funds,3,1,30,31 32
+qwen3.5-2b,rule,3a8d071fad903d3dd3897e169307904b123f3ace41a9e902028ab86eaa2ab5aa,library,add_book,4,0,0,1 2 3
+qwen3.5-2b,rule,3b31be3db71e2762ea28b799c92c6b19ebcbac1efc873736fc4ff93c0b699096,dmv,change_dl_address,2,1,10,11
+qwen3.5-2b,rule,3db926679b6aeec4390c3d0400560e6240df5fbd3acb6c5b79913d7d2f1f6f64,bank,apply_credit_card,2,1,0,1
+qwen3.5-2b,rule,3ee367e826d9e501ad72c0296a51906ccf035b37ef27c8098af1bf46cfd0461f,library,check_return_date,4,0,36,37 38 39
+qwen3.5-2b,rule,3fc092ef77e376a6e41f61ed1c2fdb291a3e4117eb8bfd331c3d19eada3f7f74,dmv,renew_vehicle,2,0,38,39
+qwen3.5-2b,rule,4039df8eeb5a0760ee2c236d82a1b99dcf20ee57d3648a4ad144b6fc5c4f6dea,online_market,add_review,4,1,0,1 2 3
+qwen3.5-2b,rule,40a4099a47ff1b0409ee7da9846fb5193731b19abf5bf76f8624fb5d1d2b45d1,dmv,schedule_test,2,0,63,64
+qwen3.5-2b,rule,43963b47f2c79035030b995cb855cb9ff2e325d8a668ac71c0c4bfd67e26ce5f,online_market,exchange_product,6,0,60,61 62 63 64 65
+qwen3.5-2b,rule,458e7eda350584f21009ea4f0d77dc966754bbd00faf67f4b9388518eadcdc4a,hotel,modify_reservation,2,0,51,52
+qwen3.5-2b,rule,488d28248b1dc38a903cf1f9045585d18f3b7dda709456cc5d41a4ffb3ad88e2,dmv,change_dl_address,3,1,12,13 14
+qwen3.5-2b,rule,4982d34600dd925ae1c7974a3072f63bb52ed9683f09f151e6876ffa82ce5965,online_market,place_order,2,0,113,114
+qwen3.5-2b,rule,4a91fd65c59709189ece77a136cc46acaa6fd5e86dab96a59231f330b7faa464,university,request_graduation,8,0,34,35 36 37 38 39 40 41
+qwen3.5-2b,rule,4b9f84bbdafb48e307f7d98ee936ad2e70f9ee7fb3805f517f9a7af259b59be3,library,borrow_book,3,0,21,22 23
+qwen3.5-2b,rule,4bd70fc98a4f25df037a967015af3c3cd05085badba0d2362121585ae0009a52,online_market,add_review,4,0,30,31 32 33
+qwen3.5-2b,rule,4c835a17bfb4f3a2d07efec1f41d6b268b988e8a75f1528fb19bf7fda4299f9d,healthcare,reactivate_policy,2,1,26,27
+qwen3.5-2b,rule,4d1fe25c815a32a23b42afba3b7c770a448a0da5698f476779ed41783ac98391,bank,close_account,2,0,26,27
+qwen3.5-2b,rule,4e15e30ddc83dc32fb9b6940d1222ea24bded65fdea33b3328c84ca04b36ef62,dmv,validate_vehicle_insurance,3,0,94,95 96
+qwen3.5-2b,rule,4f8ee646dd5154797de96f7ecfae6d8f3db22f528e1aa2f883845e8385009e47,healthcare,schedule_appointment,3,1,35,36 37
+qwen3.5-2b,rule,4f9bbcfe4c1e5f993f25eac4cb541c9f7b5d5d2f4e4b72b6eabc796cd077f561,online_market,cancel_order,2,0,58,59
+qwen3.5-2b,rule,4ff127da85a7b07f1b9e270b8c0785a127a44a63d9bc09906947fc2a03d312d2,online_market,use_coupon,2,0,131,132
+qwen3.5-2b,rule,50f9842f260c56b7d6a8d9a83442fe4d83245514c7064c59c2447cc6ca17cb21,online_market,exchange_product,8,0,78 79 80,81 82 83 84 85
+qwen3.5-2b,rule,511a1c83dc494a5119d2c07b984e386965c5503e7b9c6b8d884eca18900cd0e2,dmv,cancel_test,3,0,0,1 2
+qwen3.5-2b,rule,517cf3b7b03ffa6449435dd6ef717f6775307ea206f36ee00e251800dd143969,online_market,exchange_product,8,0,86 87 88,89 90 91 92 93
+qwen3.5-2b,rule,51c679eae7b2fe1bcc7346c1edccacecac569d4e0d03d295137a537a09ad7660,hotel,modify_reservation,11,0,121 122 123,124 125 126 127 128 129 130 131
+qwen3.5-2b,rule,5392fdd6ac5b73fc842a24155ab3b1081d304f4ce4083153c29b3eb54fbbf2a1,dmv,schedule_test,6,0,65 66,67 68 69 70
+qwen3.5-2b,rule,55b59c6883c9c3c41bf5e639e85a8026ee9704ec87818f6e9d732259b0340d10,bank,get_loan,2,0,39,40
+qwen3.5-2b,rule,56b5a2c1259992192b631e9212236ce5fe100d3230b69fa1baf627626d0b80d5,healthcare,update_policy,3,1,88,89 90
+qwen3.5-2b,rule,577cf9824dbe6dd606dd6a380641aea8e9c37310c8f8c0cebf91149418f02d2b,online_market,use_coupon,2,1,129,130
+qwen3.5-2b,rule,57bfccdd7f2db6cdfd61a9503feef40ecf16cef2e62dcf5b98984fb24021696f,online_market,use_coupon,4,0,155,156 157 158
+qwen3.5-2b,rule,59a16b46b55c23fa9eea1899b65cb3e4a714f104c95a34da57a4cb41f05b7a79,bank,exchange_foreign_currency,2,0,35,36
+qwen3.5-2b,rule,5c009335dab2949ae53b15b710a43cb12f1eef0b586ec1d85b0b81d937f81be0,online_market,exchange_product,2,0,68,69
+qwen3.5-2b,rule,5cc896500d3ce0c22919acc0d51aa6cf9fa9221d9c542d772374417f0fee0c60,library,reserve_room,3,0,44,45 46
+qwen3.5-2b,rule,5f9fb01976bd23181a29cc5b6039ea778af877a028285177eb756898aacdad99,hotel,process_guest_checkin,3,0,167,168 169
+qwen3.5-2b,rule,5fe20b23fcbb3a559e7189cb324630cf78241193d6acf34d268ea18d8e126315,healthcare,appeal_claim,2,0,8,9
+qwen3.5-2b,rule,60d01ea184f55288120bb76375717d2eed3f54a2e17828fc06eb3b64121b5695,online_market,exchange_product,2,0,66,67
+qwen3.5-2b,rule,6131ef815731eacbaebb73babdb41afe96b62881eecc50e701d1105db788b2bf,bank,pay_bill_with_credit_card,3,0,63,64 65
+qwen3.5-2b,rule,61ce875a80ec053e48bf74170ad0a2b3c93853f25c20425085ded1173a84e79a,online_market,use_coupon,3,0,145,146 147
+qwen3.5-2b,rule,6422c646780a09bbcef7769eb5f3e196322c85c35eb16be452eb84f9c02b9a3d,dmv,renew_vehicle,2,0,36,37
+qwen3.5-2b,rule,65d287f4aa9f855dab987a8f2bf1c8387421782639a4330b924e4b7b2795fe52,dmv,change_vehicle_address,2,0,20,21
+qwen3.5-2b,rule,65ed5e73f09ab327a0726cc31caf3419d3a24640694d37fa6d2163eda1064704,online_market,add_review,4,1,38,39 40 41
+qwen3.5-2b,rule,66121c2e085b498bb31f69fb504471f8503acce8568d527dda9226a2a9d28b13,bank,cancel_credit_card,2,0,14,15
+qwen3.5-2b,rule,676b7d4d787ebafdd0f5949b734e20bacb64a5c852bea33f0d7181823fd10a65,library,show_available_rooms,3,0,61,62 63
+qwen3.5-2b,rule,68ffb15359e66bf2d446d888303ce7360a33dd1f980e2cfeaddd4e261e4ca28a,bank,transfer_funds,2,1,115,116
+qwen3.5-2b,rule,691652edc9f530a9162b9d76f086c8c4b6ef306661e880a231211738f72e901e,bank,transfer_funds,3,1,131,132 133
+qwen3.5-2b,rule,6a40f9d3d9585de972de9286b86964301ed2fab44a3471ad4a787f165dfe0419,online_market,cancel_order,3,1,55,56 57
+qwen3.5-2b,rule,6cec9178239a885ee95639648a32746eb1b9ed00280f07a20cc61ea993cd9250,bank,set_safety_box,4,0,85,86 87 88
+qwen3.5-2b,rule,6d99964be85cb0c45ce8dbf93d5f5a7cae07dcbb84f994fe0df94132b665f76c,bank,transfer_funds,3,1,124,125 126
+qwen3.5-2b,rule,6edc4360c7b6439a199e9027db307e6028c89b0f8108049b2d9c1125e9a67630,dmv,cancel_test,2,0,3,4
+qwen3.5-2b,rule,6ef77a3a26aa46ba87c0b3ddbbc8b13049636c17ec584324e56beb9f5ad234c3,healthcare,update_policy,2,0,83,84
+qwen3.5-2b,rule,6f39af1537396dd3d3c09a2d8499d6ed2877b85c7ec617f044bd5ce844d4f0b8,bank,set_safety_box,3,0,95,96 97
+qwen3.5-2b,rule,711fa3fa1a5491c8fb10baf0fe7472d4b547414d2ab8abf1e47618bcb5e68405,online_market,add_review,3,0,12,13 14
+qwen3.5-2b,rule,724f3eea758e80b5bcfc2e0be69578aaba2f2e02f8394a02deb9c871ee9ebf6c,bank,get_loan,4,0,47,48 49 50
+qwen3.5-2b,rule,7281268e39761d4750c946918ac54e9ba7ce59d4b416271be3179a05a99b4bbc,healthcare,update_policy,3,1,100,101 102
+qwen3.5-2b,rule,751f7ddde472d1019b1c91ec19b708b19b81dc0e3a292bd7fab81b546cc88a16,healthcare,update_policy,5,0,119,120 121 122 123
+qwen3.5-2b,rule,7540f267486b1b2422b5386c829e052dfcbc807aaba365a41b07a646fb2e58c1,online_market,use_coupon,3,0,148,149 150
+qwen3.5-2b,rule,758f9a2de9711015daed3a34afb4d271fbf0c356688d7cdd06456497ba88f378,dmv,update_test_status,2,0,84,85
+qwen3.5-2b,rule,764288bae4f089c749924a76b2bb8c455df6757449754977b68e3afd24ca76c2,dmv,validate_vehicle_insurance,2,0,92,93
+qwen3.5-2b,rule,7763d8716d468382b310c85df60ba8cb4d61d0bd298e2e3eb0136242e5c8af3f,online_market,add_review,4,0,42,43 44 45
+qwen3.5-2b,rule,77f18687125bc7fcd8296a11df353c8bfe5d1ff93b81624888ddcba46e1b7bad,online_market,add_review,2,1,4,5
+qwen3.5-2b,rule,7b05c5326e2c1cc421f1ceea247968a778517ea62c9310bed4804b4a63f3c23f,hotel,modify_reservation,11,0,110 111 112,113 114 115 116 117 118 119 120
+qwen3.5-2b,rule,7b6be2f614c14616c0567ccd63586583bd68a975495975eba201873bb34b33e5,dmv,transfer_title,3,1,79,80 81
+qwen3.5-2b,rule,7bc5882429e2bc47df004a9869ed4b287490b57c78dd33631c37a5e651034319,bank,set_safety_box,2,0,76,77
+qwen3.5-2b,rule,7dece8feebd0c439659957592661e8200ff78d882a00a20f6fe8d701cf5f671f,online_market,add_review,3,1,18,19 20
+qwen3.5-2b,rule,7e66f3f04e51f3ada697e0d058be52e85f04f9bbef151f3c5893a8f6bf8f25e4,healthcare,add_authorized_provider,4,0,0,1 2 3
+qwen3.5-2b,rule,808cec7191785857d003ad2ce6ef995cb581621a5d754a49b725590be749135f,healthcare,update_policy,3,0,91,92 93
+qwen3.5-2b,rule,83188d21856c0e5f796d78a5abcd034a33c953b424f8abd39bcd374970794587,hotel,process_guest_checkout,2,0,170,171
+qwen3.5-2b,rule,832f070246bb626b82beb42f6ca3c572a9f03aeb2d3652523a4c960c87f289e0,bank,set_safety_box,3,0,92,93 94
+qwen3.5-2b,rule,845eb68728aa0d9c26ce01c0c5fd32226659c26f5d7ac4e747ddb5cc0f20c6a6,online_market,exchange_product,3,0,75,76 77
+qwen3.5-2b,rule,84ce5189b879261984f933ce1114ca3a38c0498fd61cc7d71c39fa3fa2221e03,bank,get_account_owed_balance,2,0,37,38
+qwen3.5-2b,rule,858dcf74861e98c5defbec11661b68577169169dfaf163fc4a0d6f467bde4661,healthcare,update_policy,4,1,115,116 117 118
+qwen3.5-2b,rule,86a41e7b50ba9f871d91a2952244e98d240218bda81c70dc241291297295828f,healthcare,update_policy,3,1,97,98 99
+qwen3.5-2b,rule,877d4bb42b8087cb9a5028299aafc656f40e407f7c5baa482a5f52dc8c31136a,healthcare,get_policy_details,3,0,18,19 20
+qwen3.5-2b,rule,890db534b47f384af7d2f8de69a0dedde71cae5a3f1a74c66936ccfa20f1930d,dmv,renew_vehicle,4,0,49,50 51 52
+qwen3.5-2b,rule,8cf8269b6538769de343d4e249245176e53677f511b37581289dd476f838f8f9,healthcare,add_authorized_provider,2,1,4,5
+qwen3.5-2b,rule,8d3835f23ad043520cb3767ba2aef2c4b138760450a0643655290bd2c544f9d4,university,apply_financial_aid,7,0,0,1 2 3 4 5 6
+qwen3.5-2b,rule,8d6cab3104e57ce238d2f6d3b88b27edeb7e559f530b18029e3795929533f13c,healthcare,schedule_appointment,2,0,30,31
+qwen3.5-2b,rule,8ddaed506e4ac89b637bb99de4eea2a55f29cf47b303934d5cf7c4b5055fb7b4,hotel,cancel_reservation,2,1,42,43
+qwen3.5-2b,rule,8e0293465a34fa6100d1a82bf27e14b60375aef17953531b5710e268404051bc,library,borrow_book,3,0,11 12,13
+qwen3.5-2b,rule,8ebd3c86051e3491f23caa60fcfa6bd3850da1bf439fd3b765a5c63aff504606,dmv,register_vehicle,4,0,25,26 27 28
+qwen3.5-2b,rule,8f8f9a32fb7fa8da849ff20efd7290abdd72cf805097b09e702e7423b8d8e9a4,dmv,transfer_title,2,0,75,76
+qwen3.5-2b,rule,8fb055bf79cca94e300783ee9fefefd9cda7c34a590e9a007598c9e7fc93f7c4,hotel,book_room,11,0,31 32 33,34 35 36 37 38 39 40 41
+qwen3.5-2b,rule,911717ca8648212856c4e89e2138ce04bfb380eba83d8b227dce4506636f0299,online_market,add_to_cart,2,0,53,54
+qwen3.5-2b,rule,93ae0e26434d64a2f462f1c0fa5dddcbe10e1ddd16fd8636f3401fd500b2e0a8,hotel,book_room,5,0,7 8 9,10 11
+qwen3.5-2b,rule,93de56cc383267dc92d477ca09471cd10ef0aa5ec0ec8b6d47696bf2d779bf1a,bank,cancel_credit_card,3,0,16,17 18
+qwen3.5-2b,rule,951e3d448aa7d9cc68dd55404e7058a73ae47835385cb73646aaafa1b90dcd1b,healthcare,schedule_appointment,5,0,43 44,45 46 47
+qwen3.5-2b,rule,956347715899d507353cbd7027c19004e83d39ace14e25ca2fc1739b26855fa7,library,borrow_book,2,0,9,10
+qwen3.5-2b,rule,963615cc43d254045fc0edf0acc13dd4143a6dccbff0238fc912ad454b13906f,bank,exchange_foreign_currency,2,0,33,34
+qwen3.5-2b,rule,970019b1bde5914b7ac5ee8b016a1c55b498ad27c465b07cdcba033528eab03c,bank,pay_bill,2,0,56,57
+qwen3.5-2b,rule,9a5d681b82c9a51e7f30413ce7ea3b4874cfb175abbd449c97509426883ce3af,bank,set_safety_box,5,0,102,103 104 105 106
+qwen3.5-2b,rule,9a7e52ec4a92c1aafabe55783c79733f007be070bfe4bb1e3cab36c314705c63,online_market,use_coupon,3,0,139,140 141
+qwen3.5-2b,rule,9ba109a11e2de280d3051a3ffc4806d00ddfb999dc4870c2e17a3e21da1a0cde,hotel,process_guest_checkout,2,0,172,173
+qwen3.5-2b,rule,9c7aed3ccd8e190b77d39cb943191894a4abcb02f25eb36897a399072101fa12,healthcare,update_policy,4,1,103,104 105 106
+qwen3.5-2b,rule,9c81bd4d0405bfac3743e3b8c6a3de74cb68c5a2b1c823af64c689b62dcbdf90,dmv,change_vehicle_address,3,1,15,16 17
+qwen3.5-2b,rule,9d2535d25393f3b9e0a00b2b93d82eafaef68ce96b3b5767af45e2368f4c74ba,bank,cancel_credit_card,3,0,23,24 25
+qwen3.5-2b,rule,9d6633f406006563d320f622e2416b688b42555ef4f63367735f3ca90844c90d,hotel,place_room_service_order,2,0,157,158
+qwen3.5-2b,rule,9dd610b0f8acac0be9d4fede49cf1f534daaa9c1a79025a4e785c55aa3aa2a65,healthcare,update_policy,3,1,94,95 96
+qwen3.5-2b,rule,9e9e643d9d7b19d81555bda0578994d46d15190e688ab9004ce1fa22e0e6cd0d,healthcare,update_policy,3,0,85,86 87
+qwen3.5-2b,rule,9ecef7d56cc1580706a7cfe8c0a581753368761a266b537126fba27de06544bc,hotel,book_room,2,0,5,6
+qwen3.5-2b,rule,9fea410e45e5aefa4cf7ea8bbcd13a58fb82042eaf566682ee1837d896ba79a4,hotel,process_guest_checkout,3,0,176,177 178
+qwen3.5-2b,rule,a05a59b6848dc6b9127da2e6bcb6b8a650d1024ea0b724ce4fc97c47b9484bad,healthcare,submit_claim,2,0,55,56
+qwen3.5-2b,rule,a06e51371d1b22cbfe87c2b4f728ed12f470f7f1af8e375f98ecec150eff8f66,library,borrow_book,5,0,16 17,18 19 20
+qwen3.5-2b,rule,a0d4ea9bfa003e2d77df7f4138e9a70b71301b7d3a6dd42af12a61672745d548,bank,transfer_funds,4,0,127,128 129 130
+qwen3.5-2b,rule,a261d7244aba610308e9ec4f990634684445fb4be182fa1bece8affb4975b0be,online_market,get_order_details,3,0,105,106 107
+qwen3.5-2b,rule,a2b5191a06d920b0fa7b92e99af99390fffe359ae35d52e8f24b0ef0aaebfbb4,online_market,add_review,2,1,10,11
+qwen3.5-2b,rule,a3fdda0e2bd716b33c81828e89f5c283499f9345a50ad43cc02af008806e6629,healthcare,schedule_appointment,2,1,28,29
+qwen3.5-2b,rule,a455d9a3f3e43a960fcccbb88f057e54ea83c8f7b58ea11689fbef43706b37c4,bank,transfer_funds,2,0,120,121
+qwen3.5-2b,rule,a49b04ef4a6a989ba093c801d5a61f1b807630d16c63506278ac89db78b1315d,library,borrow_book,5,0,24 25,26 27 28
+qwen3.5-2b,rule,a6a7d0bdfec7ac4537196c3c0ffd9ccd8b13f610ed3d986cdc6cec92f6fe8d0b,online_market,exchange_product,5,0,70 71 72,73 74
+qwen3.5-2b,rule,a80e9b633ce3db090169aaa2d48a62c99902f76943541761321b052f61eb5513,hotel,request_room_change,6,0,181,182 183 184 185 186
+qwen3.5-2b,rule,a89ea38e36d5c5d51b2e72cc6d65a2ded37d976d253e240b9a4cb9b75d027a94,healthcare,update_policy,2,0,79,80
+qwen3.5-2b,rule,aa178a59aec992836b545621885278e9ab1ca463455aed508692702d0470e816,hotel,register_loyalty_member,2,0,179,180
+qwen3.5-2b,rule,ab7e9916f99d818db634071de0668089a2ca1f916d386ec99d24d6fdbfc18cf3,online_market,return_order,5,0,120 121,122 123 124
+qwen3.5-2b,rule,ae0b08a08eb307fd4e7d534ba08f832eac668ed179d5a94bba882883f55f9569,healthcare,update_policy,2,0,81,82
+qwen3.5-2b,rule,afbdd02a8183016777b7fa44909a8852506c053f4ff30440abde4e403c549bf5,university,enroll_course,10,0,24,25 26 27 28 29 30 31 32 33
+qwen3.5-2b,rule,afcd37ebd95081bb32e38cc4be382130e06f45227b4976e1cfdd9fa887196483,hotel,modify_reservation,14,0,132 133 134,135 136 137 138 139 140 141 142 143 144 145
+qwen3.5-2b,rule,b1ca610f3b97401ae5f93d0525a21907cf7d5a31bb85def937ed59cf383a4b06,dmv,validate_vehicle_insurance,4,0,86,87 88 89
+qwen3.5-2b,rule,b2618b458586263e291425ca65644ff5b168d7eafc4fe8dd4f0c3a0bd8f2ee90,hotel,book_room,8,0,15 16 17,18 19 20 21 22
+qwen3.5-2b,rule,b72a6af82309b83c4714bc3a7b6b17711e2168b1412234240f0644aaf377d3c0,bank,open_account,2,0,51,52
+qwen3.5-2b,rule,ba19c63e3aee75b0480cfdeb056b3e7528a9c3ec68c04e58720aae3a696a7528,hotel,cancel_reservation,2,0,44,45
+qwen3.5-2b,rule,bab77f41b494ed78e5ae7a2bc99046eb9028b0f48045204fe3a078c37e26ac3f,hotel,modify_reservation,8,0,79 80 81,82 83 84 85 86
+qwen3.5-2b,rule,bbd013ad718be727074d75364c20dff6b3663d8f9e549cc3626489df18cb7043,dmv,change_vehicle_address,2,0,18,19
+qwen3.5-2b,rule,bdd9f2a6760febb8bd5774886712738aea516365b04161d950c853c84b43fcf6,healthcare,get_claim_details,3,0,15,16 17
+qwen3.5-2b,rule,bdfae73bb50b2f96a09cf3d4a0a7e3120784779c816bbef46ac19f3f39a0e8ab,hotel,book_room,3,0,12,13 14
+qwen3.5-2b,rule,c132430171485d3d571bbe10d9aa3aebfa88f4a94cb152ce1ca3c2e7fd0c333e,dmv,renew_dl,3,0,33,34 35
+qwen3.5-2b,rule,c23d15c6d79b3845f23ff4fc739649b4b176ada086421b279fb5eded5f059d68,bank,set_account_information,2,0,74,75
+qwen3.5-2b,rule,c2931dec674166ae13c00512c2afe0e9ab62a33f68599f129c5ca1814ca1e5a2,dmv,renew_vehicle,3,0,40,41 42
+qwen3.5-2b,rule,c322a92d1ba982e0114dea6a038f02a170a181a619766308a87b0dab38a1fb07,healthcare,schedule_appointment,7,1,48 49,50 51 52 53 54
+qwen3.5-2b,rule,c46bd505e11e682f1cc156c3bca608276d5dda72ce1b23cce864ef735fd0274d,online_market,add_review,3,0,27,28 29
+qwen3.5-2b,rule,c5547bd8afa55cff4aaee1ec8399ca39eb9d2ef9258da1289601d2fc97298c51,healthcare,submit_claim,5,0,67 68,69 70 71
+qwen3.5-2b,rule,c64d42fe2e89296eb0fbf3ac60a2c88bda665bbe1a6a4f74be13ffdbc2a636a0,dmv,transfer_title,2,1,77,78
+qwen3.5-2b,rule,c78ce1198b9593e359ecef5ee8d4197a056414fedefffdac094c397899274317,library,reserve_room,7,0,50 51,52 53 54 55 56
+qwen3.5-2b,rule,c842b7bc536fcc6af011bdfbb1bdfce30b81db3ca363d321a40b7af734f580f9,online_market,place_order,4,0,109,110 111 112
+qwen3.5-2b,rule,cabfc0de20ec49f7fa98ab22f1f605e1d4b88d1ba52906b2c42312e661de99b7,hotel,place_room_service_order,4,0,159,160 161 162
+qwen3.5-2b,rule,cc079797a18a62e27e8c001b58726bd524c621f3987b3358e6076c3dd8ed3342,online_market,add_review,2,1,8,9
+qwen3.5-2b,rule,cdea704702490fce0ba9aaa7c9d5c5333518ddc0240ac9c44bfe14ee28b84fa5,bank,pay_loan,3,0,66 67,68
+qwen3.5-2b,rule,ceea166b4f90cfc76227749769f52a5f5664771598ef9c25e62d34a3044c4308,bank,get_loan,3,0,44,45 46
+qwen3.5-2b,rule,cfca4881781611f5e094a7c228486d9a72bf6ea5b32e9b4cf476ae81bcb8473c,bank,transfer_funds,2,0,122,123
+qwen3.5-2b,rule,d33afb384009fc4083fd6eb36ed1fd3fb8f440637215a25631dc955f908324f9,bank,transfer_funds,3,0,117,118 119
+qwen3.5-2b,rule,d35197d6a06da69ce4f35c292c10066ed76fedd468fa622cd172e62f1e120f08,hotel,place_room_service_order,8,0,146 147,148 149 150 151 152 153
+qwen3.5-2b,rule,d3e0d25efd6f269b9a15eafc8ce08ec53dfa8ed229a8ac2854332267e976be9a,healthcare,reactivate_policy,4,0,22,23 24 25
+qwen3.5-2b,rule,d48f086c9e0e9638383009befcb1499a79738fe44dfc7cccd9b320620f470445,bank,set_safety_box,4,0,107,108 109 110
+qwen3.5-2b,rule,d5f82770d3974c8d570df67fc8e162e724eb486b5f3285eb0c30b4bf239949ef,dmv,update_dl_legal_name,2,0,82,83
+qwen3.5-2b,rule,d6d9069e8f5628601d80c6317691b3272a03f09c0e910375fd9401a8d8fc1504,dmv,transfer_title,4,0,71,72 73 74
+qwen3.5-2b,rule,d89eecd1c93f09b51571f75b645f0def2223d7d72a3498fa30e40eda08a4df4b,healthcare,schedule_appointment,5,0,38 39,40 41 42
+qwen3.5-2b,rule,d91741d7180cc0ce5e54b01a1fd72c1b51cb32ca3a2efbe4198cd61054ad03b9,hotel,modify_reservation,5,0,57 58 59,60 61
+qwen3.5-2b,rule,d9204627b6039a2d8d9aa2a6bf1613eeea77648ca206b023e496dac6c0f2b9c6,online_market,add_review,2,0,6,7
+qwen3.5-2b,rule,dba1500cb7b9993fc82471a014d05cfcc7308e8e3b7c228ac092747e22eca583,library,remove_book,2,1,42,43
+qwen3.5-2b,rule,dc74f248effac1111660f62d6f41c48045fc451abe4a26e33e7b08f0d88c2277,healthcare,update_policy,4,0,107,108 109 110
+qwen3.5-2b,rule,dc7b386aebd229e1935b30caca68cc83b1b22bc41f4ca71b116f20518301729c,healthcare,schedule_appointment,3,0,32 33,34
+qwen3.5-2b,rule,ddb64657230b68be6f13b73a4436d04c3a6da75335d05be7d501b4cce6c9c09b,bank,apply_credit_card,2,0,4,5
+qwen3.5-2b,rule,ddda589f343dbccc281c6e8df97f6721ded3ac3dab489fdf9008f0d650b1c885,healthcare,update_policy,4,0,111,112 113 114
+qwen3.5-2b,rule,e2bd9d722b65179430673f5dbee67fb924caa9ecc2e1348e0bb17cc32e89eed0,healthcare,deactivate_policy,2,1,13,14
+qwen3.5-2b,rule,e4697d12a432def9eeed8b0a3074c8cc771c70834842e8516826b7cbde2bdebc,hotel,place_room_service_order,3,0,154,155 156
+qwen3.5-2b,rule,e58489c1813f6c147dfcd151b7098297b22ab756a958e0f419f09660a2888fea,bank,pay_bill_with_credit_card,2,0,61,62
+qwen3.5-2b,rule,e5aaf91c41367241a6d040b8c7df7b9d8d7bd3ab05300980dedc96ee4871b555,healthcare,submit_claim,5,0,62 63,64 65 66
+qwen3.5-2b,rule,e62bf6a5b7a395e87b314ca1a429655bed1d4ebb47803fc146ee54384b75eb22,university,declare_minor,7,0,13,14 15 16 17 18 19
+qwen3.5-2b,rule,e637745d1224bc3381e5b9a235eee04ec1be5492753112cdc26b65f2dc677939,dmv,change_dl_address,3,1,5,6 7
+qwen3.5-2b,rule,e70ea09d4b48c664e21fd8bdaaac1d12351ed7f0488af8ed6715fd402c703248,bank,cancel_credit_card,4,0,19,20 21 22
+qwen3.5-2b,rule,e7c46d89134c0623240d200a9b9029543bb85f6a9934ce4acb46cf6ab5cc143d,bank,set_safety_box,3,0,78,79 80
+qwen3.5-2b,rule,e812165f65f8634d8d336a853f68c93ba039b1d1544a8269be31cdff4da866a9,online_market,add_review,5,0,46,47 48 49 50
+qwen3.5-2b,rule,e88fe94bf83c874c0037c2eec38390bb858b36132f278ee425b2cec007fbe990,online_market,use_coupon,3,0,142,143 144
+qwen3.5-2b,rule,e8a680571506560df2cc626381d11b35816e5a28e1b0676219103a9d7ff8c1f5,bank,set_safety_box,4,0,98,99 100 101
+qwen3.5-2b,rule,ea3fe0e5ac0d7aa31c749016ae88e86e5a5bb8b580f1ad55632c3616ccfc58f0,online_market,use_coupon,4,0,151,152 153 154
+qwen3.5-2b,rule,eb7734ea70ed50d6f70eff19416be8898e8617c776025c6770634653710b069f,dmv,renew_dl,2,0,31,32
+qwen3.5-2b,rule,eb78911dfad81657a6886e51e52ee9aa4e9b98e47241343af7e33bb920190462,dmv,schedule_test,6,0,57 58,59 60 61 62
+qwen3.5-2b,rule,ed34dc637e08bb64f3ee86563d4d53b79fae5d9a5564d86fa8220d50621851c3,online_market,use_coupon,5,0,167,168 169 170 171
+qwen3.5-2b,rule,ee2b3c12b7acc4a3d87fc8382ec475562272d39c71d20cf2a081e0a342e1bb68,bank,cancel_credit_card,2,0,12,13
+qwen3.5-2b,rule,ef6e09050ff8706c8e8edbc7888476b5ab02c7f31b4d7df324c4d13f8c7947dd,hotel,modify_reservation,4,0,95,96 97 98
+qwen3.5-2b,rule,ef913207859cc1864507038eb8ada336c984194d94e6d300f146e03d3d98a8c9,hotel,process_guest_checkin,2,0,165,166
+qwen3.5-2b,rule,f4f85a1bf53ebeb0433c3693fca4009c81c21d0bac6649d5e56e625bba6734d1,dmv,register_vehicle,2,1,29,30
+qwen3.5-2b,rule,f5f7ef413bd411d8065dd8402c59c7781a3a17bf81a7e931afe596f945df586e,bank,deposit_funds,2,0,28,29
+qwen3.5-2b,rule,f6bcbea3c790fb45b1a82a9a19a312912203b75c02d7e031dd73808daf9f373d,online_market,use_coupon,2,0,125,126
+qwen3.5-2b,rule,f739352a41234a2ff637996a97f15acfc4e10da9049c172bcb3f4441658a8234,hotel,modify_reservation,3,0,62,63 64
+qwen3.5-2b,rule,f80ae9f23a77fbec25b81a53a60b5092d99c64e7c767f706b0490e68cea9aa21,hotel,modify_reservation,2,0,53,54
+qwen3.5-2b,rule,f914b18d81a881b6d14b4e713d1e88b9b518cb8f7852aabe05bec0a2e069b2a7,library,return_book,4,0,57,58 59 60
+qwen3.5-2b,rule,f92a34d0e2f3a7e2c8ac90010eba85569742643f78785e30d580a9a11b49986f,online_market,add_review,3,0,24,25 26
+qwen3.5-2b,rule,f94bbd3009a13fb4f9146222087ad1a561f9b3c5815b58850620b46144044293,hotel,modify_reservation,3,0,65,66 67
+qwen3.5-2b,rule,fafa5fb47571098a98233c2061d746f0de816aa40e63ce69ab9ad2427c9d9e20,dmv,validate_vehicle_insurance,2,0,90,91
+qwen3.5-2b,rule,fd5f30ec97c8cdbe382fc722179fe1960b51cbf991762bbc9f9b403ccbbf6ec3,online_market,use_coupon,4,0,163,164 165 166
+qwen3.5-2b,rule,fe6519b65bf16b7bf15ce66c1454932ee9605d313f39e4ad498e14f46b90b6c3,online_market,return_order,3,0,117 118,119
+qwen3.5-2b,rule,fe8d52cb36a7421ae9bb75ac2cb4ab393f8aff768e487b23559cc140699e6aa1,library,borrow_book,2,0,14,15
+qwen3.5-2b,rule,fec4de8818c18b4a62119d3ac5d8fd36686201c231fc6cf24a393a7dc5e3b6fa,hotel,request_room_change,3,0,191,192 193
+qwen3.5-2b,rule,ff46c1b6623ca792aafa0f9cf8b55b9532313b6939a763d85ebb7b27c099a925,bank,pay_loan,5,0,69 70,71 72 73
+qwen3.5-2b,rule,ffddc5a004ae7effef369ab536724cccb0248893fdfaf03fbf3d637f02b45c18,bank,apply_credit_card,3,0,6,7 8
+qwen3.5-2b,prompt,01c619606dd20046d3b63d1287d94eaa443cfa7224054266be66b4edf68f9065,hotel,book_room,3,0,0,1 2
+qwen3.5-2b,prompt,02aa9236c21dae313783c979359290ac6dc61793cbb454b4428606fb79749a45,bank,pay_loan,5,0,69 70,71 72 73
+qwen3.5-2b,prompt,02b0c11859ef231b3650aba00fc22e2c4574178bcb48a957ceccf20a7788ee14,hotel,place_room_service_order,3,0,154,155 156
+qwen3.5-2b,prompt,02bdb15812585b3539a0940b9b76ae992e036c2c8032b67828a6b231862f7103,dmv,change_dl_address,2,0,8,9
+qwen3.5-2b,prompt,03893ab1dbcd548079df8a9b3658a5abac85d0e07b94000e8b2d8822661bdbb5,hotel,place_room_service_order,8,0,146 147,148 149 150 151 152 153
+qwen3.5-2b,prompt,04fcf08ff39a56dc81b7f2877dd4c70304a13ed68d058a206c78ef84aaa397cf,bank,pay_bill,2,0,56,57
+qwen3.5-2b,prompt,05502582e0f6b34170627723a966ef4ced10d1b5dc8b03eef612fed70c4bba09,healthcare,update_policy,4,1,115,116 117 118
+qwen3.5-2b,prompt,080f00006e8026e23aab225b7c8859bad427e3acfb608b6332ebcb5cf7b91e8b,university,apply_financial_aid,5,0,0,1 2 3 5
+qwen3.5-2b,prompt,0bae2a695591fb02bff2234cd45e09bc3142e07f3787418e5599fda236a51bf1,healthcare,submit_claim,2,0,57,58
+qwen3.5-2b,prompt,11c085288eb13a6e37f98b838753cadd5a33971a32f558f10e2be3a5c3e3d993,bank,apply_credit_card,2,0,4,5
+qwen3.5-2b,prompt,123feaff86a743abee0ee2d990d03cabad0512a4c1f4714ec3fc96d986a2630a,bank,transfer_funds,3,1,124,125 126
+qwen3.5-2b,prompt,13c770db27b769fb6b865b5023f9f610dffb7b4677063dbb2bfb1475c6d5c84b,bank,set_safety_box,2,0,95,96
+qwen3.5-2b,prompt,13fabc7961e5c261259b78409ddc0ba4a0d4e279ee3ea244a9d4dd90c44cf38d,university,request_graduation,7,0,34,36 37 38 39 40 41
+qwen3.5-2b,prompt,15c74030241d642a97119b435bacd71f128256f3e4231e8a8d2af468aa338482,library,borrow_book,2,0,30,33
+qwen3.5-2b,prompt,1693e039d83434b0b3b3fea9b35144b9c0feafac2e8cdb39705fbcf014c3631f,online_market,use_coupon,4,0,163,164 165 166
+qwen3.5-2b,prompt,174f263ad6347431c8bbb7b330e85393c39b957ca3aaf2d2542724db09aaf720,hotel,modify_reservation,2,0,112,115
+qwen3.5-2b,prompt,1baa594e9b54684d72b2931bd2b6e9188adaa347280d5e031bc79bc7140c3525,bank,transfer_funds,4,0,127,128 129 130
+qwen3.5-2b,prompt,1be546b687cf4dc6e2e21c4a645f2e4c2268a8382852f096cdd5b37983d5a9e9,bank,apply_credit_card,2,0,6,8
+qwen3.5-2b,prompt,1c0c6a6fca1ccd8fd0ce54eb930c196fe0f18565084218f9a3cbe4478139b234,healthcare,submit_claim,5,0,62 63,64 65 66
+qwen3.5-2b,prompt,1d08c3320a6723511baf336468deb5c08b7aeab3df1193ac61a21df322a28ee0,library,borrow_book,2,0,21,22
+qwen3.5-2b,prompt,1d416a28e4b0dc125c5abd1b44934b10696fa07b2cf48922835eda61aeaf49b2,online_market,use_coupon,3,0,148,149 150
+qwen3.5-2b,prompt,1d46c77500b8c9b80ed173fc655e037beb696aa36cd7304da22c7b30c3dc9112,dmv,register_vehicle,4,0,25,26 27 28
+qwen3.5-2b,prompt,1d8aa835b448896353eb8a3fa3633b0f9529808b3d0a4e9fc84e5fcfd75a834e,hotel,process_guest_checkin,2,0,165,166
+qwen3.5-2b,prompt,1ffeef04b6ee33f0187b886812379db09d315b2db2f252c0d6ade8b9962bc5ed,hotel,request_room_change,2,1,187,188
+qwen3.5-2b,prompt,212f02e6d6c2de20218ed6de06b883cd3f8d189c1d3d57bfbd26162c4f779856,dmv,validate_vehicle_insurance,3,0,94,95 96
+qwen3.5-2b,prompt,225c2005b0453742d5c034ae86abcdd3c6b763c8c08be096d49cb74e110ccf2d,dmv,validate_vehicle_insurance,2,0,92,93
+qwen3.5-2b,prompt,22e08561664df07cc70f74799398f2c3c89db80a775beff936347997694cf442,bank,deposit_funds,2,1,30,32
+qwen3.5-2b,prompt,23120403533d0fba51a720e8589838785bf8b6698d1ac86302d926e1e8c94acb,online_market,use_coupon,3,0,139,140 141
+qwen3.5-2b,prompt,231bcacbd1b988100c008418327faf280da95412217582421f9ad685f92d8dda,dmv,change_vehicle_address,2,0,20,21
+qwen3.5-2b,prompt,234559f7765b87f8c8208e42bfee5d352744c713da0900f596133ddbeb0f54ac,dmv,validate_vehicle_insurance,2,0,90,91
+qwen3.5-2b,prompt,24d34b2daef1dd67c00692b4ef995495bc3c763f17bb6823146a6101cd7c42cd,dmv,renew_vehicle,2,0,46,47
+qwen3.5-2b,prompt,25a2a9666aacb21b59d1cb1fdff5bdc6f9c563823e0d9108e997441a462d5849,bank,set_safety_box,4,0,81,82 83 84
+qwen3.5-2b,prompt,26afafdfbfc5a0071e0336a742af367bace6012e15b7a37f01396e3bcdd182e9,library,add_book,4,0,0,1 2 3
+qwen3.5-2b,prompt,273fb519d24fadf1240a8ac211f4377e1aebc04be6b400b748068cc5e33ed04b,dmv,renew_dl,2,0,33,34
+qwen3.5-2b,prompt,28e1142dead12e21a1f9f0a152bb74cd086364f0eaf856b5eb3b23b0a7398d82,hotel,modify_reservation,4,0,110,116 119 120
+qwen3.5-2b,prompt,29a5f6fac0f9baa6f90574f7666e7f453441b5cf773bda12802bc8a17a8aafb8,online_market,add_shipping_address,2,0,51,52
+qwen3.5-2b,prompt,29b1e7f1847f260a90b918a52c79a93fe2eee151e37d8ccdf554ce9db635126d,dmv,schedule_test,3,0,65,68 69
+qwen3.5-2b,prompt,2a854ffeb79839d1907cdf39ea13622387a554ed41844b6d8205b01478e416f1,bank,set_account_information,2,0,74,75
+qwen3.5-2b,prompt,2ba62a576fd91b14c723883863bbf2540171d7adaa82954967cafc28baee4c7d,dmv,update_test_status,2,0,84,85
+qwen3.5-2b,prompt,2bc99ffe2419adf3cb220c0a91f6dd1cc4223b9dec6b00cf9df3073ec948c24d,bank,pay_bill_with_credit_card,3,0,63,64 65
+qwen3.5-2b,prompt,2c3beb2138f0364d4ef52c19b4385b94c3fcf5bfff18063769cfbd00884581c7,university,declare_minor,5,0,13,16 17 18 19
+qwen3.5-2b,prompt,2d4c08b6a6e374c664c873bb76f4c6a8effba896625f17ab1a87cde2a18ae60b,online_market,use_coupon,3,0,142,143 144
+qwen3.5-2b,prompt,2dd4e0839b8ceb30b4f2e54e84c2ec5c8318404c4bd31a8684a57f682cca9e5f,healthcare,submit_claim,2,0,73,74
+qwen3.5-2b,prompt,2e7af8348fc31458e91ec96d6f0781a23be1f9e150fbb2070ac732f92a5060ed,online_market,add_review,2,1,10,11
+qwen3.5-2b,prompt,2fcce7a129fe826db905e572dcbf621530d3df1a0b77709d4109ab6a07d490cb,dmv,renew_vehicle,2,0,36,37
+qwen3.5-2b,prompt,32655450c487d6b639693cfaa42da804cdcee7db2eaac2bc4ecb890f7d0617b2,online_market,use_coupon,4,0,159,160 161 162
+qwen3.5-2b,prompt,331b9e9a534ba8b4163a958a071b6ab180dcd619223239429c61e31ed2d9fbb5,hotel,modify_reservation,2,0,55,56
+qwen3.5-2b,prompt,3393435ab9a36fe15f025b656a5205fdac9925db44653ec05a22d44748989754,online_market,exchange_product,5,0,95 96,101 102 104
+qwen3.5-2b,prompt,33db309d1ad5f05d3a06b84d68a364c2bd8e762c180849f2079f5543faef9649,healthcare,add_authorized_provider,4,0,0,1 2 3
+qwen3.5-2b,prompt,3405e389c88a9fe4d5ca72dfb9f68e4922905e0c84908226091ca28dbf7e3af8,online_market,exchange_product,2,0,66,67
+qwen3.5-2b,prompt,3436b3b57c41fe5ce53ce5c10c8e52f3d18bbbf45a4bf68e9affeb6d82306ddf,library,show_available_rooms,3,0,61,62 63
+qwen3.5-2b,prompt,3848edd472303e2caa0482d35ab646150fe00c6cadff9e06f19ec9a3f314cca0,university,enroll_course,8,0,24,25 27 28 29 31 32 33
+qwen3.5-2b,prompt,386bd7d3c18980ad81c23ae04798f2a142964bb96c1e7065b55420026b9bb23f,online_market,exchange_product,7,0,78 79 80,82 83 84 85
+qwen3.5-2b,prompt,390f5862ebeb792c88c2b371c70947350b52f2b041e522a336af12b7c7bfb981,hotel,request_room_change,3,0,191,192 193
+qwen3.5-2b,prompt,39f393b44ccc31f45df14ca6bd9091f7ebb5abf06f3e27fbcdc7e2d0c021c5f1,bank,pay_bill,3,0,58,59 60
+qwen3.5-2b,prompt,3d8a94689a85f13f55b98a2ff84b83cb38a9968afb45600f0dd24119691768da,online_market,add_review,4,0,30,31 32 33
+qwen3.5-2b,prompt,4097c455fedf01766ed85285f23e717da8adc07e6de909b70e8a439dc400ce4b,bank,cancel_credit_card,2,0,14,15
+qwen3.5-2b,prompt,432d2b17f44a4b1916bc9cb250c9b3ad09e4a35a07a0556f01304ac8aa2e9436,online_market,add_review,4,0,34,35 36 37
+qwen3.5-2b,prompt,43997c9a4ac4a89c1c24b020022d8d55c374ecfaf29b16ba57a2a7f12242505e,dmv,change_dl_address,3,1,12,13 14
+qwen3.5-2b,prompt,482c9d753e5a19110eced446fbe3bb9b540966988574cadb6351dd91da315ebb,bank,transfer_funds,3,1,131,132 133
+qwen3.5-2b,prompt,4d3077c53bca437fcead6478faa5a4a20e5b4f195f1721973631fa701179405c,library,remove_book,2,1,42,43
+qwen3.5-2b,prompt,4d973e47d81c579f6925f6a5baefc5651920ac226398b3125841205e701340d6,online_market,use_coupon,3,0,133,134 135
+qwen3.5-2b,prompt,52ce4101bb5724c720b586a41b2785106b2227a3c1c9b1b3f0757a8e02223689,dmv,renew_vehicle,3,0,49,50 52
+qwen3.5-2b,prompt,54a12fed49f244a8a166018b6ddac8e21da36ff1cc785aa1b308dcc2a6f00604,healthcare,schedule_appointment,2,1,28,29
+qwen3.5-2b,prompt,54d3b7b9a021083e0e7a2c436287a20a904fd9c04361cf84b5b03ff7d5c13083,online_market,exchange_product,4,0,70 71 72,74
+qwen3.5-2b,prompt,56a6795f52f75d391fa788a83f0fe475e67d1481d0b9d0e6ab83c377b72ddb8c,bank,close_account,2,0,26,27
+qwen3.5-2b,prompt,56df260a4e71ce0ca14cdeecba5dd2abee4e2cfa28b3c0099d51ad1f5e5cae92,healthcare,deactivate_policy,2,1,13,14
+qwen3.5-2b,prompt,57136010ae852cd33c3105516d9ae995554ca3510891f9cc8a714d47fff493a4,dmv,change_vehicle_address,3,1,15,16 17
+qwen3.5-2b,prompt,57658792db9b7174c279d097735ce0edff46cf1cd1e39348e4995e6c7704558b,bank,exchange_foreign_currency,2,0,33,34
+qwen3.5-2b,prompt,57b99391dec5536fb4a424159d29d19a658328e503f0bfc38337f3e1a6e75e87,online_market,place_order,2,0,113,114
+qwen3.5-2b,prompt,592599b8c3e530df532cfb85085a4217b0658e1e071f6b409265a35c5b79171b,online_market,use_coupon,3,0,136,137 138
+qwen3.5-2b,prompt,595b3bba2037fdfdf600a5ba45fe657c09fa8cb45d3421e9fc1b2a5b1a41188a,hotel,book_room,2,0,9,11
+qwen3.5-2b,prompt,598de7e10efa38d052c80ecbcc677faf261b6e52c066af6b02c23e7304b8e5f5,bank,cancel_credit_card,2,0,12,13
+qwen3.5-2b,prompt,599fe195e824eadfa8ec2a3f48edc7b18560ade2af0b57cf7fb7a7a810d14260,bank,cancel_credit_card,3,0,16,17 18
+qwen3.5-2b,prompt,5cf786c3f74ca093057870bfd95bb94cfec4661b2391ef61f0e54b16247691b6,bank,get_account_owed_balance,2,0,37,38
+qwen3.5-2b,prompt,5d0665ca6b61930d429992c24bd839d5135e66c7292331fb21e07e3d64070c22,healthcare,schedule_appointment,2,0,30,31
+qwen3.5-2b,prompt,5d89b8cf868f35ae870d0645e68e6e928dff935275659bff4bb9b5744be3319a,dmv,schedule_test,2,0,63,64
+qwen3.5-2b,prompt,5e5fd2e25b24f78885709e57d9106e43c00fb7a7d1ebc3a44f880e1d57e8aa1b,online_market,cancel_order,3,1,55,56 57
+qwen3.5-2b,prompt,5fd7a9ed57b779f1418a64e9f181a502ce74db672bc32dee08d11ac42f7df350,online_market,add_review,3,1,38,40 41
+qwen3.5-2b,prompt,606cd14adb9a54487cf6dd93bc243f747d0e666b5b6853a01efe58396655795b,bank,transfer_funds,2,0,120,121
+qwen3.5-2b,prompt,612a26964d3c19ff213b082a7678ea4826295212a9c4738d1ca128b26496976e,healthcare,appeal_claim,2,0,8,9
+qwen3.5-2b,prompt,64b853c4fef51fdebe5ca287ca8818421a8d288e375fb5e67c367f3fbf1f7cd0,online_market,add_review,3,0,24,25 26
+qwen3.5-2b,prompt,64ed3b859b0face74c959ec49655240ad0c855a6a85d7a7ab0a95b9d5d0a407d,online_market,add_review,5,0,46,47 48 49 50
+qwen3.5-2b,prompt,680189b32fdaba4b86e93170806b9fdc1dc946e4b307fb38026cd0b195117a20,library,borrow_book,3,0,24,26 27
+qwen3.5-2b,prompt,6af4b64b5db774973fe18d2db5cb3a81e3a449f9654772f4e387e5df2af965ac,online_market,add_review,3,1,18,19 20
+qwen3.5-2b,prompt,6db06f6b8facc452e71cb91a60d72513f4603718659f83c4c58e45c4cf88153d,bank,set_safety_box,2,0,107,108
+qwen3.5-2b,prompt,6e04df800b0d252973b7289057f35813a94db3e4e4e434fb2e930a7cc43de646,dmv,schedule_test,4,0,53,54 55 56
+qwen3.5-2b,prompt,6fcaf5bbcc91da73122fba3cf459a4ea9c02128eb45845455f6e774d0c28d7b6,dmv,change_dl_address,2,1,10,11
+qwen3.5-2b,prompt,6fe9b0c5c67e93443aeefe128ed742775276f2b7e2e68007b1408c6ab8d0cc9a,dmv,cancel_test,3,0,0,1 2
+qwen3.5-2b,prompt,70789d21bf411f72424e785976df620b4f16b6e334906fb6571c2caa14f94e62,bank,set_safety_box,2,0,85,87
+qwen3.5-2b,prompt,73b6aed4b28415e23092634b011d91d5a104e7a8a4cadd347041b8d81d592405,library,update_membership,2,0,64,65
+qwen3.5-2b,prompt,742bb35bbcbd45a2ad90df805f9eb986fd953b545916cf13f3a0cd6cfd08797b,healthcare,update_policy,2,0,81,82
+qwen3.5-2b,prompt,7529db3449c088fdbef7fe548bc907bfb8df58a72e6726960d2866537b5fe90d,hotel,process_guest_checkout,2,0,172,173
+qwen3.5-2b,prompt,78406f0a673bbd36f057c4d1bb048ce073ab9b5df1f657d67fa2893747c92e6f,healthcare,schedule_appointment,3,0,32 33,34
+qwen3.5-2b,prompt,78bed7682ba2ff7c52ccb851cacdb46cc6b4a29fb65205323a27bbdb38b2fef4,library,pay_late_fee,2,0,40,41
+qwen3.5-2b,prompt,792a53e95a9768bbc78e2a2572d81dea8d8cb9f253830c1865e4669e27a34a66,bank,get_loan,3,0,41,42 43
+qwen3.5-2b,prompt,7af32188ada35c1bdcad5e2f9df2eeae9ec1110830fbc4ec93fcfe683f174568,bank,set_safety_box,2,0,92,93
+qwen3.5-2b,prompt,7cb9ecdb22926674e564426000827a80cd310d5abe02db8f4a57a070a0127465,hotel,modify_reservation,3,0,69 70,72
+qwen3.5-2b,prompt,7e3b45cee76b23a2ccc87083aa065a5bab6b3df595bed8b4bcdfdb34af521471,hotel,request_room_change,6,0,181,182 183 184 185 186
+qwen3.5-2b,prompt,7ed245dbbf5be453b01f369a17a7dd9849b3b6760f9dc6d694e07a9c82b4a179,bank,transfer_funds,3,0,117,118 119
+qwen3.5-2b,prompt,7ef97bd1ce1bd3348d5eda34e6d654ee3e67dd7e8bd99b4e7f50d2f557e8fd45,hotel,book_room,2,0,23,30
+qwen3.5-2b,prompt,7f462e1a47d0a3f83ac9a81741930620644e11c56431a1d5b73fda19174a8e8d,library,return_book,4,0,57,58 59 60
+qwen3.5-2b,prompt,7fd069b491aa8be105c8c862fd6cb79256054b993878479c07e8809d0f84f0a0,bank,cancel_credit_card,3,0,9,10 11
+qwen3.5-2b,prompt,836730463df7194f41d7b913a40ebaeb6ccb74f6195b0c25e78b5ae2e5e25618,online_market,add_review,2,1,15,17
+qwen3.5-2b,prompt,859c81ad18583db1e74ce5b630ff23de9677b64fa2d3148ffc7e88478eb2350c,bank,transfer_funds,2,1,115,116
+qwen3.5-2b,prompt,85e77f4129643cbe70ac52477bf114990384c326ef1b26bd3b994523a0093786,bank,transfer_funds,4,1,111,112 113 114
+qwen3.5-2b,prompt,895438b9ade24adff7c38c82964d6876e6b0836702d16f61c840725669bcec74,online_market,add_review,3,0,12,13 14
+qwen3.5-2b,prompt,8ba67541911b77b471133cf44815456b71f6287b04031bf99bc15980117caecd,bank,transfer_funds,2,0,122,123
+qwen3.5-2b,prompt,90171533d93ca8e0eaa600206475b04b8cf774c1e272a7fda9bf14098b879347,online_market,exchange_product,6,0,60,61 62 63 64 65
+qwen3.5-2b,prompt,91144d3ffc7a9402ee4921700391bded4f66a0716b580dd44be5a01cd3861cfb,healthcare,add_authorized_provider,2,1,4,5
+qwen3.5-2b,prompt,93f4ff0f3684e5f929a27d2c110c4cc21eb44cc99575af6413852cda2472d8db,hotel,cancel_reservation,2,1,42,43
+qwen3.5-2b,prompt,940965bf484cd66c4f133d857e74471e4559d062d297cd03dbc566624e405b39,online_market,return_order,2,0,115,116
+qwen3.5-2b,prompt,940cee4f96a32ce8cbb61a2ac456c5af9ed50a44856515aaa998c0aca285f3f4,online_market,use_coupon,2,0,125,126
+qwen3.5-2b,prompt,94554d4721a279ae20f4efeeed86f85781f7e930df646c123fc21a0567b6e702,dmv,validate_vehicle_insurance,4,0,86,87 88 89
+qwen3.5-2b,prompt,964f09e0909715f2d4cc446d1d3811a69c404090adee3d80068d5623ed381837,library,borrow_book,3,0,11 12,13
+qwen3.5-2b,prompt,9656ef01d26283bbe306942edb82f1221b72cc97c1b77f32b020f07e5ba0baf5,dmv,update_dl_legal_name,2,0,82,83
+qwen3.5-2b,prompt,97019a6ce2a3b61ea4140abd29e989fdce6e087be36d978ef81e7fbb154b7b18,bank,apply_credit_card,2,1,0,1
+qwen3.5-2b,prompt,97e22dcaab751733ecee26d671b15c325ef3e8337df3ebf537247709bce333f9,online_market,add_review,4,1,0,1 2 3
+qwen3.5-2b,prompt,990cecb89ce6325f2ac67762dd68d58e3287384ba747333fc628d9b92088d114,healthcare,submit_claim,2,0,55,56
+qwen3.5-2b,prompt,9abae55c56b8c6613c8ef58f8e2f4e9236c0820973fc59d3841b77938d0e6388,hotel,book_room,3,0,16 17,19
+qwen3.5-2b,prompt,9b81da6e813b6c77ea4f93fabc2d45f403fa6b0162f394265435c02d74b73a6d,healthcare,submit_claim,4,0,67 68,69 70
+qwen3.5-2b,prompt,9bff3e08d80035abec47cadd34973f369ab7f443ff6a700a5f1b5321fe40f043,dmv,renew_vehicle,3,0,40,41 42
+qwen3.5-2b,prompt,9d2862404d07609e42259bbfcdb24177a58283f225f4051e182e031bb93af469,hotel,modify_reservation,2,0,51,52
+qwen3.5-2b,prompt,9f73d8ca24eccbddb1cc16b8521f80de863103a07e0c901da12ef78afc62891e,library,borrow_book,5,0,16 17,18 19 20
+qwen3.5-2b,prompt,a29a0645259e195e1988c951c9e63cd8d73c7d1be50c2dba9c57f65dc5feef60,hotel,modify_reservation,4,0,47,48 49 50
+qwen3.5-2b,prompt,a3514e0b2d3f98ffb7d0dc05a81dd4145639cec9848ebc3c4d1b0aff59b342cf,healthcare,schedule_appointment,5,0,43 44,45 46 47
+qwen3.5-2b,prompt,a3620361da1d6d059a9400f270b0e3bd1fbb6ae61c739b6d780d19f3d9d2dbf9,bank,pay_bill_with_credit_card,2,0,61,62
+qwen3.5-2b,prompt,a367987d49844a33136329cf813584e3b0a2b0e6ade61d9d11aaa3871086a0a1,healthcare,get_claim_details,3,0,15,16 17
+qwen3.5-2b,prompt,a49c5d66b2b6c3a98ecf6d4264abe079314075407d9540c65b2fd137aa109e6d,dmv,transfer_title,4,0,71,72 73 74
+qwen3.5-2b,prompt,a5f0d17d9ebc3a24e465ede1cfbd2cb87bcbf6ccc4963611aad559fb2d9c625d,library,reserve_room,3,0,44,45 46
+qwen3.5-2b,prompt,a6cfc99b8716fc0772c5b96bdc42367e23395415da981cca212409437df01641,online_market,return_order,2,0,120,123
+qwen3.5-2b,prompt,a73cff6798aea1152f691c0bb75b3f91d02356ee548394fd63b6044b9e00b88c,dmv,change_vehicle_address,2,0,18,19
+qwen3.5-2b,prompt,a77b4e1c086ea1cbe54f578f3b5cd0f8d8cb1995ebe4461da1012f6229c259b1,online_market,add_to_cart,2,0,53,54
+qwen3.5-2b,prompt,a9007550c1c02201c8684d98603b6286457fc18345cdb49e8d85858f916accb2,hotel,process_guest_checkin,2,0,163,164
+qwen3.5-2b,prompt,aa8464b8a85d6a6eee6647f49afc79a0bbdd8dc5d1777af7a5c157608eeb442e,hotel,book_room,2,0,3,4
+qwen3.5-2b,prompt,acd8220bdd0a8f191368e433ec8dd8311e949a03387cc1077e3d5a7c8afb0504,bank,open_account,2,0,51,52
+qwen3.5-2b,prompt,ad2046ed8064710f581c0491964581722b8d2476704923cbb71dd250a46c6ad8,online_market,place_order,4,0,109,110 111 112
+qwen3.5-2b,prompt,ad50b2a0006ba87bfd967fd3bf0b285e38c3e07758c0bf8a348900627a037dc4,hotel,process_guest_checkout,3,0,176,177 178
+qwen3.5-2b,prompt,b02536c49bcc70a2691c6857ad7400e49cbd89b428348d6137ce082375fb21a2,online_market,exchange_product,3,0,75,76 77
+qwen3.5-2b,prompt,b15026e73ab571b76ddb946e85d1586c51509fe796b5e20edf308602878577f9,library,borrow_book,5,0,4,5 6 7 8
+qwen3.5-2b,prompt,b23fb2db97f864c09e51109cc8a44123574b17a25692e4169c3e122dc151b554,healthcare,update_policy,2,0,107,110
+qwen3.5-2b,prompt,b2b835046ad04e7d9a8ab135b8ecadc87aab41f14e44f969742df13193ca20be,dmv,schedule_test,2,0,66,67
+qwen3.5-2b,prompt,b2eae4e8ae7d930d63b1328224cab3fdbb24e67483bbf7317cc1ccac39ed6942,healthcare,reactivate_policy,4,0,22,23 24 25
+qwen3.5-2b,prompt,b485204314cd18125567f8211b845d7c9dd8a9c550430ff121853349d76d7568,hotel,process_guest_checkout,2,0,170,171
+qwen3.5-2b,prompt,b5d966708f6020d4129a2bf8806ca057bb745f490cc7d5ddf0d03b6494ede6aa,bank,get_loan,2,0,39,40
+qwen3.5-2b,prompt,b6f4e8131d5b28a461833004d47075d193d7271a23f8dd040d011ff74fe66849,dmv,schedule_test,4,0,57 58,59 62
+qwen3.5-2b,prompt,b6fa880dd47b9c1807ac9e6625e2b77ea7ec31e99d79e37e41c7ab8e2f93445f,dmv,transfer_title,3,1,79,80 81
+qwen3.5-2b,prompt,b730b99bb38e7b3ea2daa59e405ded525654d23b6547b4c61c95d43fc1d22370,online_market,add_review,3,0,21,22 23
+qwen3.5-2b,prompt,b7fb21ca4fb044c02e5a79abe439ef1524b2beeb76db02c5729a8b03aaa7f9f7,hotel,register_loyalty_member,2,0,179,180
+qwen3.5-2b,prompt,b8cd4c5234ec4cbee20657f6d2155bc4fc08509f2bfa03c9f459818394abe4eb,hotel,place_room_service_order,2,0,157,158
+qwen3.5-2b,prompt,b8e3cb6ac085c51d50db2ba5eea6afe6b81330809196433b56fe9c88cb2ce724,healthcare,reactivate_policy,2,1,26,27
+qwen3.5-2b,prompt,b916ad1eccd36e528386fe45867933b6b072e32ad0818a30c398c6d80ba8490d,online_market,use_coupon,3,0,145,146 147
+qwen3.5-2b,prompt,b93f732f05da857cb369d7eedeb6f64eece9b68d2ff2ccd182d010c84fb46e5f,hotel,modify_reservation,2,0,101,104
+qwen3.5-2b,prompt,bc91b9f82a42d6900125826abbb7b4d4a04f65c8a93bbdc4e90fff3f33eebf90,healthcare,update_policy,2,1,88,90
+qwen3.5-2b,prompt,be5ae14afa2336ce4b62d2fcc2af64348bf98f9395a6afc86915a84a7d044b79,online_market,add_review,3,0,27,28 29
+qwen3.5-2b,prompt,bff700aba14e414ed16474afcceb38c06e4e0a173829c40a7683019e228e474c,online_market,add_review,4,0,42,43 44 45
+qwen3.5-2b,prompt,c0ccd9d3c516cdfdb9bf885a71e837032befe9f70c945ab9a433b777596a000e,university,drop_course,3,0,20,21 23
+qwen3.5-2b,prompt,c36f2fd0b12220e7972800296d3837b96d135cca938f14c9f9a511120b239426,healthcare,schedule_appointment,5,0,38 39,40 41 42
+qwen3.5-2b,prompt,c50a2f726e287dd9cab142725567ba529fe447483f1b576ddbda69e587246e90,dmv,register_vehicle,2,1,29,30
+qwen3.5-2b,prompt,c686e2fd3d65152c45db1f139119a61438d99855c0a69796d7a86c07b0fe3ae2,online_market,use_coupon,2,0,127,128
+qwen3.5-2b,prompt,c6b3fe443364d53f48c0b70370835af5b2b5657c5cab6cb60499b449f010bfce,healthcare,schedule_appointment,7,1,48 49,50 51 52 53 54
+qwen3.5-2b,prompt,c77d2b04e5ebedaf8d38b6cda89c0c7c6cfbaf4b1d108a9949223e2c316f3996,bank,cancel_credit_card,3,0,23,24 25
+qwen3.5-2b,prompt,c819f5dcc98826fddf4f570eadf5794aa1e8061e5ba4feb1722688b08fddc166,online_market,add_review,2,1,4,5
+qwen3.5-2b,prompt,c8eaba377bfb0dd3fc9387a06c4603ea7ec12e36caf01838dc23ac7df0919da4,healthcare,schedule_appointment,3,1,35,36 37
+qwen3.5-2b,prompt,cc9996af14527f1bfc3ab99fdf8fa5836e7926be861b0174c9efd3c890a4b271,dmv,renew_vehicle,2,0,43,45
+qwen3.5-2b,prompt,ce44aeaf311304979ff70fe2192fd0455522f06bc09018c758ab1433337de2ce,bank,pay_loan,3,0,66 67,68
+qwen3.5-2b,prompt,cee4443589a144f115d18e281153a1024f1c670c6e7e09a0899d1326396b1c6c,university,change_major,5,1,7,8 9 10 12
+qwen3.5-2b,prompt,d004ca1a710b79508a94e6d660c21dc869dae4a77362eb2d1c662fecfca5afd8,hotel,book_room,2,0,7,10
+qwen3.5-2b,prompt,d06d20e8d7592a0b40be8696a75067a938fb94897ba26c8955dcefe3aebcbfe1,online_market,add_review,2,0,6,7
+qwen3.5-2b,prompt,d1e64c847bf1bde3967f3b8a611cf033aabdc6cc6fc8e5e76b620a696b44d132,hotel,place_room_service_order,3,0,159,160 161
+qwen3.5-2b,prompt,d242d237f5e4219ea3dcf7718e6ffd42ee66cd37ab0324e11df6081f0fc28dcd,healthcare,appeal_claim,2,0,10,11
+qwen3.5-2b,prompt,d61a5eacf552c80eb63ac2a5a05e2aa6c8a14e088022daacf3c7f58e86e7128f,dmv,transfer_title,2,1,77,78
+qwen3.5-2b,prompt,d6cab6904b9d5d2fcdc45f4ae6c29a3b16519ee2411f3c04dfd050833dadb358,online_market,get_order_details,3,0,105,106 107
+qwen3.5-2b,prompt,d7f6ba3381eab816708242677d70e8106ede71ed8ff23c5599bfb85aca97534b,online_market,use_coupon,5,0,167,168 169 170 171
+qwen3.5-2b,prompt,da94f86fb411d5d59e0a0fcd22ed46a35d4a6312197174bdf05a60b604693b6f,bank,set_safety_box,3,0,102,103 104
+qwen3.5-2b,prompt,db15fedf69d74a6aec3b15d0f0f111216a6bfcfa21b737fc4856afd67dd9216b,bank,get_loan,2,0,44,45
+qwen3.5-2b,prompt,dbc2473633ba06a8bb6bf712553246f7b27b0a2e0b1a4812afd97672fefa7bbc,library,borrow_book,2,0,29,31
+qwen3.5-2b,prompt,dbd5978ba7b73be898cf118a364b28bbe9851bbb803f1f174e027049452034cd,library,borrow_book,2,0,9,10
+qwen3.5-2b,prompt,dc257ad7e706011e278582fa6cd02a334247e41c20245db8198bb73c0ab6d831,library,reserve_room,2,0,50,54
+qwen3.5-2b,prompt,dcddff8f59b0f9d64cc08e88d21334238e498ca4d1f15a5bee528ac956525d9b,healthcare,submit_claim,3,0,72,77 78
+qwen3.5-2b,prompt,ddddd2d2437d23047d480f8548d2ddbf32f437e50d381afd5af7c26b55e2c58c,hotel,modify_reservation,2,0,68,75
+qwen3.5-2b,prompt,dfb13bc3a8a9eccad5c3cbf9bfe9881e9b8fc3a30489a6193cfb71958e5acd24,online_market,exchange_product,2,0,68,69
+qwen3.5-2b,prompt,e0c7cf7ee6d03783afeed5d3de194728a332bf17ac82f24bdc9ccb1122b7a2f8,library,check_return_date,4,0,36,37 38 39
+qwen3.5-2b,prompt,e257eec7e34b72fec0d0cf9c97d09f33742d4a83b2bcd583b8a0c85caa2fa8a0,hotel,process_guest_checkin,3,0,167,168 169
+qwen3.5-2b,prompt,e5218077f9489100955178f44166a09db63b6583bd8c8a4d36c80d5d679d12f7,healthcare,update_policy,2,0,83,84
+qwen3.5-2b,prompt,e7cc9ac4237d9303f387c1f4a5f79eb26027d927198d10b75fb734f83c90f389,dmv,transfer_title,2,0,75,76
+qwen3.5-2b,prompt,e915aaff16aae86b44eddd68190e178b0b597fcf506958491505948e202bd7f4,dmv,change_dl_address,3,1,5,6 7
+qwen3.5-2b,prompt,ed539cf9f5a07ca81c43cf17fb6f75e1bb70590329475671ac2e0e6e988a9f3a,dmv,cancel_test,2,0,3,4
+qwen3.5-2b,prompt,ed6304a0f8f39f2be97ea5a05b8e2240c14795eb69d755a28ab1a05eaa0ffdb5,online_market,cancel_order,2,0,58,59
+qwen3.5-2b,prompt,ed8e2d317706bf17c1bf49ed5a66fa3358d105eced021c45ed3fef515b2a9625,bank,get_loan,4,0,47,48 49 50
+qwen3.5-2b,prompt,ee4d92cf71aedd9d196a7f0c3f6daa0717b909acaea6362837c3104e9f83c5fa,hotel,process_guest_checkout,2,0,174,175
+qwen3.5-2b,prompt,eed92df857cbba7f9cd0822377cc056b800cba8ab536f236ae9a1545ddfa19da,dmv,change_vehicle_address,3,1,22,23 24
+qwen3.5-2b,prompt,f5b631c0150c0ef5e6fa87996a7ce2fcbe90001e79b7d6e20a22c9ee61408678,healthcare,update_policy,3,1,97,98 99
+qwen3.5-2b,prompt,f698977272f1d869817fa3a34ab15b4c9d6a0e8ecf6abf829c33922f25444e5d,hotel,modify_reservation,3,0,121,130 131
+qwen3.5-2b,prompt,f7dce244252ff2afdc6f18fd8766d1b74b35d8382cf4aae897f9e8c7b3e9a9e2,hotel,request_room_change,2,0,189,190
+qwen3.5-2b,prompt,fa1c4b2263aafb5ef9916c33f695d91ce4e78e9933f3b2ddbeaf4f80e6679cc8,healthcare,get_policy_details,3,0,18,19 20
+qwen3.5-2b,prompt,fa5b85eaf4ce4fe1b53447b7b453f4383e1420138d10ea0e7a3bc480dbd30897,online_market,use_coupon,2,1,129,130
+qwen3.5-2b,prompt,faf07413f4921b8f74a9201bcae96ea1411854cacaf1650ba5ad5933c899a65d,online_market,use_coupon,2,0,131,132
+qwen3.5-2b,prompt,fb013eb9df9036fe5f62c9ee5fbbc6b3757aa370e8242260e753cc735adfb2ad,online_market,use_coupon,4,0,155,156 157 158
+qwen3.5-2b,prompt,fb3aacd56d72993d782d742793148ea23dae330ed2cfbd77d30e21c260c793c6,healthcare,update_policy,3,1,100,101 102
+qwen3.5-2b,prompt,fcfb2e8ab39ab783ecce282cd580069df7be8a021db2bf1ceaf893540f60151a,bank,cancel_credit_card,4,0,19,20 21 22
+qwen3.5-2b,prompt,fe80a83b94f360f3a9250ff9c4b57ea2d747722b025360d0f422af556d5856f9,online_market,use_coupon,4,0,151,152 153 154
+qwen3.5-2b,prompt,fead3514f492c9a3862d58e32efdf67027bf06b0dd374d11c51cf7a646cfdeaa,healthcare,update_policy,3,1,94,95 96
+qwen3.5-2b,prompt,ffae100f43fb0f776d6c52df7be6cd0085f107681568ec51b29ebd4fa6c2a27e,online_market,add_review,2,1,8,9
