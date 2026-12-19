@@ -4,7 +4,9 @@
 
 ## 当前状态
 
-本仓库包含相关研究文献整理、SOPBench 公开记录的离线分析和单卡实验准备工具。公开轨迹统计用于研究诊断，不等同于本研究新测得的严格首次成功率。尚未在沐曦 X203 上完成训练或推理实验，也没有本研究方法的实验结果。
+**从 [X203 实验手册](pilot/X203实验手册.md) 开始。** 手册覆盖环境选择、模型下载、冻结模型基线、LoRA 训练、单次执行评测与配对比较。
+
+现有实验为固定五动作空间的合成预实验。本地用官方分词器和随机初始化的小模型检查了运行流程，尚未在沐曦 X203 上测试完整预训练模型。SOPBench 公开轨迹用于离线诊断，不能当作新测得的严格首次成功率。
 
 ## 代码
 
@@ -18,10 +20,22 @@
 | `pilot/build_triplets.py` | 验证合成三值决策样本及合法动作标注 |
 | `pilot/decision_sets.py` | 验证部分可观测流程中的多路径监督标签 |
 | `pilot/check_metax_env.py` | 不下载模型地盘点 MetaX 服务器环境，可选测试小矩阵反向传播 |
+| `pilot/x203.sh` | 在 Linux 服务器分阶段配置环境、下载模型、训练和评测 |
+| `pilot/qwen_snapshot.py` | 下载指定提交的 Qwen3.5-4B 或 2B，核验分片 |
+| `pilot/permit_tasks.py`、`pilot/test_permit.py` | 合成取证工作流、离线训练标签、单次轨迹模拟及测试 |
+| `pilot/run_permit.py` | 两种冻结提示、三种 LoRA 监督目标与单次评测 |
+| `pilot/compare_permit.py` | 配对比较、错转对和对转错统计、按规则重采样 |
 
 ## 本地复现
 
-离线分析需要联网获取固定提交中的 SOPBench 数据。
+合成环境自检只需要 Python 标准库。推荐 Python 3.10 或更高版本。
+
+```bash
+python pilot/test_permit.py
+python pilot/permit_tasks.py
+```
+
+以下离线分析首次运行需要联网获取固定提交中的 SOPBench 数据。
 
 ```bash
 python -X utf8 pilot/fetch_sop.py qwen3.5-4b qwen3.5-2b

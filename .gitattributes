@@ -1,0 +1,4 @@
+# Preserve pinned Git blob bytes and consistent pilot code hashes across checkouts.
+pilot/source/** -text
+pilot/*.sh text eol=lf
+pilot/*.py text eol=lf
